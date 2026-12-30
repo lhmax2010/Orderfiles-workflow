@@ -314,6 +314,8 @@ sh examples/v12/dv2-pilot.sh gstreamer --print-only
 
 开机内模式的所有冷试次都要提供 cold_service 对应的重启收据，包含同一 boot ID 和重启前后的 PID 与出生时钟。热试次不重启服务。开机内模式成功后，用 `python3.11 -B orderfile-workflow v12 verify-in-boot --output "$PLAYBACK_RESULTS"` 复验 `in-boot-evidence.json`、每组安装与启动绑定、逐次收据、每臂 hooks、预热归档、MISSED 限额和 stock 恢复。旧测量缺失的绑定须按缺失字段记录。
 
+服务进程可能以服务账户运行，普通账户无法读取其 `/proc` 条目，因此读取服务 PID 必须在 root 窗口内进行。
+
 精确双侧 Mann–Whitney 以 `|U − n₁n₂/2|` 为极端程度，平局用平均秩并计入等于观测距离的排列。p 值为距离至少与观测值一样大的所有标签分配所占比例。例 `[1]` 对 `[2,2]` 得 `1/3`。GStreamer 的已发布开机内记录保留原报告的试次口径；跨开机推断使用 ABBA 的开机单位。
 
 ## 10. VD 预检、恢复和离线重放
@@ -329,6 +331,8 @@ python3.11 -B orderfile-workflow v12 recover --site "$PRIVATE_DEVICE_SITE" \
 ```
 
 适配器提供 `recovery_identity()`、`recovery_reboot(initial,folder)`、`recovery_inventory(boot)` 和 `recovery_restore(plan,backup,run,before,boot,folder)`。前两项返回序列号、镜像与 boot ID，第三项返回同一开机的包名到完整 NEVRA 映射，最后一项返回新开机上的 stock 复核摘要。原批准计划、准入、派生计划、hook 归档与文件清单须保留和复验。旧开机、库存不符或任一恢复收据不完整时，状态保持 HELD。Tizen 训练样例使用原窗口备份及原计划内的 stock RPM，重装前匹配各 RPM 与 hooks 的摘要。
+
+v1.2 已知限制：开机内测量如果在设备准入之前出错（例如适配器的 `arm_plan` 出错），流程仍会把状态记为 HELD，但这份记录没有准入和回滚输入，`v12 recover` 会以 `recovery has no sealed admission and rollback inputs` 停止。遇到这种情况，请保留状态文件和运行目录，不要修改记录，然后联系交付方。该问题计划在 v1.3 修复。离线 G/N 流程不受影响。
 
 - Build ID 只能通过 scope、A 等价与 G/N 检查后注入。编译时钟必须由可审核证据固定。CMake 只许可证明过的安装改写／重链接。DSO 接口、源码、ET_REL、闭包或候选部署不匹配均阻断。训练数据不足、UNKNOWN 或严格排除超过 2% 维持原回退。
 - 换根重放命令为 `python3.11 -B tools/replay_signed.py "$COPY_OF_SIGNED" "$NEW_REPLAY_OUTPUT" --artifact-root "$READ_ONLY_ARTIFACT_MIRROR"`。输出位于镜像外。原绝对路径去掉前导斜杠后映射至镜像，绝对软链接须转换为镜像内的引用或目标字节。重放仅访问新根。
