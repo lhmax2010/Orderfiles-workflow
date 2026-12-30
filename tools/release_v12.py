@@ -58,6 +58,8 @@ def payload(root):
         relative = path.relative_to(root).as_posix()
         if "__pycache__" in path.parts or path.suffix in (".pyc", ".pyo"):
             continue
+        if path.relative_to(root).parts[0] == ".git":
+            continue  # a clone whose root is the release tree keeps Git metadata here
         if path.is_symlink():
             raise ValueError(f"release contains symlink at {relative}")
         if path.is_file():

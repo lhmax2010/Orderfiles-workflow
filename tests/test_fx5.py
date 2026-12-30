@@ -17,7 +17,7 @@ from physical import run_in_boot
 from privilege_boot import APPROVED, BOOT_RACE, COMMAND_SHA256, DB_FILES, admitted
 from provenance import descriptor, read, sha, write
 from recovery import recover, run_guarded
-from release_v12 import scan
+from release_v12 import payload, scan
 from test_device_v12 import locks_for, mock_in_boot, mock_measurement, service_restart_fixture
 from unique_linkage import compare
 from workload import compiler_command
@@ -208,6 +208,16 @@ class ReceiptBindings(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "release reference differs"):
                 publish_orders(root, {}, {"one.so": order}, "Demo/G",
                                receipt={**proof, "release": descriptor(changed)})
+
+    def test_release_payload_ignores_git_metadata_only_at_root(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root/".git").mkdir()
+            (root/".git"/"HEAD").write_text("ref: refs/heads/main\n")
+            (root/"docs").mkdir()
+            (root/"docs"/".git").write_text("not repository metadata\n")
+            (root/"README.md").write_text("release\n")
+            self.assertEqual(sorted(payload(root)), ["README.md", "docs/.git"])
 
     def test_i08_marker_found_only_inside_compressed_member(self):
         with TemporaryDirectory() as tmp:
