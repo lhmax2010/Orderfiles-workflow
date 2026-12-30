@@ -1,7 +1,7 @@
 {
   "archive_metadata": "archive headers and member payloads scanned recursively without lossy decoding",
   "documentation_addresses": {},
-  "files_scanned": 237,
+  "files_scanned": 238,
   "manual_review": {
     "archive_member_payload_and_provenance": [],
     "non_text_payload_semantics": [
