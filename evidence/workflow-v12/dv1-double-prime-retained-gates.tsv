@@ -1,0 +1,9 @@
+elf	a	b	c	d_baseline	d_train_entry	d_release_entry	changed_dependency	ordinary_input_sha256	baseline_input_sha256	release_captured_order_vs_signed	order_sha256
+libdali3-core.so.3	PASS	PASS	PASS	PASS	PASS	PASS				MATCH	7460b7f0878c30408a993ebd73aae0228a81d56a188985cc6234eee4a15eab1b
+libdali3-adaptor-application-normal.so	PASS	FAIL	PASS	PASS	PASS	PASS	libdali3-adaptor.so.3.0.0	7a56f971e6389c8518b221a2453bde7b1e682855a8b4208c60db8cc742d09c2b	aad70f4428beff7fb0ecf90776e59a1323259f98ad86d0909af11b63a69d90dc	MATCH	688f5ed1fe7d00e3b34a12dbae6ecac80d9a3a59c23d41c07c2a9ed710091569
+libdali3-adaptor-gles.so	PASS	FAIL	PASS	PASS	PASS	PASS	libdali3-adaptor.so.3.0.0	7a56f971e6389c8518b221a2453bde7b1e682855a8b4208c60db8cc742d09c2b	aad70f4428beff7fb0ecf90776e59a1323259f98ad86d0909af11b63a69d90dc	MATCH	be5a56177873027a684306bfccf002529e0c5cf4423b041af0163f7ec52c8cd3
+libdali3-adaptor.so.3	PASS	PASS	PASS	PASS	PASS	PASS				MATCH	8e5a920f991dc361b1fbf1433771f608bf6e0b8a325f3b77bf0adc7d74c55ad9
+libdali3-csharp-binder.so.3	PASS	PASS	PASS	PASS	PASS	PASS				MATCH	711d49ba8ad72950cd460a81e20e5a9b65a6570cb614383270c89624cfb479eb
+libdali3-toolkit.so.3	PASS	PASS	PASS	PASS	PASS	PASS				MATCH	c75adc0bbaf59186014ff74158b0298190a775c6f0bb10da762dd42051475bfe
+libdali3-ui-components.so.3	PASS	FAIL	PASS	PASS	PASS	PASS	libdali3-ui-foundation.so.3.0.0	f8febc676097420fd909771cab078a2fc9165ebbb2e540fa4a5e2297a11dbec5	b9d22dba6a439bf3c4bf02f821af2988fab38f91c2fc23b7bd94fd576ef9c7b8	MATCH	8037c037df54831efb1827b5fa0e09327790d3e9b78ca38c8d15a0bfc6e8f43e
+libdali3-ui-foundation.so.3	PASS	PASS	PASS	PASS	PASS	PASS				MATCH	52eeed316fae53cc970a9eea0b89b7c2fde4097903aa56bfe7f700f8d9f925c7

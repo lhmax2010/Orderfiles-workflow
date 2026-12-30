@@ -1,0 +1,72 @@
+{
+  "schema": "common-orderfile-package-v1",
+  "package": "ffmpeg",
+  "spec": "packaging/ffmpeg.spec",
+  "architecture": "armv7l",
+  "build_system": "make",
+  "targets": [
+    {
+      "soname": "libavcodec.so.62",
+      "installed_variant": "ordinary",
+      "variants": [
+        {
+          "name": "ordinary",
+          "output": "*/libavcodec/libavcodec.so.62*"
+        }
+      ]
+    }
+  ],
+  "workloads": {
+    "TRAIN": {
+      "argv": [
+        "/usr/bin/ffmpeg",
+        "-v",
+        "error",
+        "-threads",
+        "1",
+        "-i",
+        "{assets}/fixtures/train-a.h264",
+        "-f",
+        "framemd5",
+        "-"
+      ],
+      "inputs": [
+        {
+          "path": "fixtures/train-a.h264",
+          "sha256": "7bc7d95da9b0d07949bd90bbca261eeb43cdbf9075937a7fd67db15b8a4ab55c"
+        }
+      ],
+      "oracle": "baseline-stdout",
+      "repetitions": 1,
+      "stdout_sha256": "baseline"
+    },
+    "HELD_OUT": {
+      "argv": [
+        "/usr/bin/ffmpeg",
+        "-v",
+        "error",
+        "-threads",
+        "1",
+        "-i",
+        "{assets}/fixtures/v1-held-out.h264",
+        "-f",
+        "framemd5",
+        "-"
+      ],
+      "inputs": [
+        {
+          "path": "fixtures/v1-held-out.h264",
+          "sha256": "9d91af984e1b624c548c26994fb5c689bbe85878584826acda9a46de98f06d07"
+        }
+      ],
+      "oracle": "baseline-stdout",
+      "repetitions": 1,
+      "stdout_sha256": "baseline"
+    }
+  },
+  "collection": "qemu-user",
+  "policy": {
+    "exclude_and_record": false,
+    "non_inline_limit_percent": 2
+  }
+}

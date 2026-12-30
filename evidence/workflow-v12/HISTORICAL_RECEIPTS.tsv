@@ -1,0 +1,4 @@
+receipt	format	use	missing_for_strict_verification
+DV-1‴	v1.2 严格规则之前的收据格式	历史候选部署、HELD_OUT、恢复和签发字节	同轮 route、TRAIN、collect 绑定
+R22	v1.2 严格规则之前的收据格式	历史设备训练和可重放原始 profile	stock BOOT_RACE 的 commands_sha256 与新轮次绑定
+GStreamer M4′	v1.2 严格规则之前的收据格式	历史开机内测量和已发布统计	逐组安装、开机、试次和恢复的摘要链

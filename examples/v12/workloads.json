@@ -1,0 +1,23 @@
+{
+  "application": {
+    "measurement_mode": "abba",
+    "profile": "dali3.json",
+    "display_resolution": "1920x1080",
+    "launch": ["/usr/bin/app_launcher", "-s", "org.tizen.ise-default-dali-setting"],
+    "terminate": ["/usr/bin/app_launcher", "-t", "org.tizen.ise-default-dali-setting"],
+    "first_frame": {"dlog_tag": "DALI", "message": "eglSwapBuffers finished."},
+    "cold_trials_per_boot": 3,
+    "hot_trials_per_boot": 3
+  },
+  "playback": {
+    "measurement_mode": "in-boot",
+    "profile": "gstreamer.json",
+    "display_resolution": "1920x1080",
+    "launch": ["/usr/bin/player_test", "<MEDIA_URI_ON_DEVICE>"],
+    "interactive_phases": {"create": "a", "display_surface": ["ds", "0"], "prepare": "pr", "start": "b"},
+    "ready_marker": "wp_presentation_feedback.presented",
+    "cold_service": "muse-server.service",
+    "cold_comm": "muse-server",
+    "media_requirement": "Use the same separately admitted H.264/AAC fixture in each arm."
+  }
+}

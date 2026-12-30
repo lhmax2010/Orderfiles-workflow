@@ -1,0 +1,17 @@
+gate	status	detail
+read_only_admission	PASS	Identity, HDMI-A-1 1920x1080 @ 60 Hz, stock snapshot and BOOT_RACE
+candidate_payload	PASS	8 ELF digests and SMACK labels match; 6 Release RPMs
+candidate_display	PASS	60 148500 1920 2008 2052 2200 1080 1084 1089 1125 0x48 0x5
+candidate_remount_audit	PASS	0 boot remount records
+candidate_cache	PASS	4 pinned shaders present
+candidate_boot_race	PASS	4 direct checks
+controlled_reboots	PASS	2
+boot_retries	PASS	0
+held_out_1	PASS	org.tizen.NUIGadgetViewer PID 1033; first frame and normal exit
+held_out_2	PASS	org.tizen.ise-default-dali-setting PID 3809; first frame and normal exit
+held_out_oracle	PASS	6e8dcf72fd0ea00ad7fd0648c419c71ea82c69080d466036b0ec4cc776767a52
+stock_restoration	PASS	8 ELF and SMACK, 24 NEVRA and RPM verifications, 11 hooks match
+stock_cache	PASS	All four warm shaders removed
+stock_mount_and_uid	PASS	ro,relatime; UID 5001
+stock_resident_pid_counts	PASS	1,1,1
+stock_boot_race	PASS	4 direct checks

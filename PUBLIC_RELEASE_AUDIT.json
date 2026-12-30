@@ -1,0 +1,23 @@
+{
+  "archive_metadata": "archive headers and member payloads scanned recursively without lossy decoding",
+  "documentation_addresses": {},
+  "files_scanned": 237,
+  "manual_review": {
+    "archive_member_payload_and_provenance": [],
+    "non_text_payload_semantics": [
+      "workflow/v1/workloads/gstreamer/held-out.s16le"
+    ],
+    "private_names_and_site_specific_terms": []
+  },
+  "private_identifier_count": 8,
+  "release": "v1.2",
+  "schema": "orderfile-public-audit-v1",
+  "scope": "release payload; generated metadata independently scanned during verification",
+  "status": "PASS",
+  "synthetic_test_address_usage": {
+    "tests/device_sdb_selftest.py": "IPv4 endpoint parsing and mocked reconnect",
+    "tests/test_device_v12.py": "IPv4 endpoint parsing with mocked SDB transport",
+    "tests/test_fx4.py": "IPv4 and IPv6 text generated to exercise scanner boundaries"
+  },
+  "violations": []
+}

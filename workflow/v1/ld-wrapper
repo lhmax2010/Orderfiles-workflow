@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""Run as the actual linker selected by the build's compiler driver."""
+import os
+from pathlib import Path
+import shlex
+import shutil
+import subprocess
+import sys
+from uuid import uuid4
+
+HERE = Path(__file__).resolve().parent
+sys.path[:0] = [str(HERE), str(HERE.parent / "generic")]
+from native_link import ORDER, build_id_args, require_no_icf, take_option
+from profile import match_target
+from provenance import descriptor, need, sha, write, read
+
+
+def expand(args, parents=()):
+    for arg in args:
+        if arg.startswith("@"):
+            path = Path(arg[1:]).resolve(strict=True)
+            need(path not in parents and len(parents) < 16, "recursive linker response")
+            yield from expand(shlex.split(path.read_text()), (*parents, path))
+        else:
+            yield arg
+
+
+def run(argv):
+    config = read(Path(os.environ["ORDERFILE_LINK_CONFIG"]))
+    real = Path(config["lld"])
+    need(sha(real) == config["lld_sha256"], "actual linker differs from pinned tool")
+    args = list(expand(argv))
+    if args in (["--version"], ["-v"]):
+        return subprocess.call([real, *args])
+    outputs, _ = take_option(args, "-o")
+    need(len(outputs) <= 1, "ambiguous linker output")
+    output = Path(outputs[0] if outputs else "a.out").resolve()
+    root = Path(config["build_root"]).resolve()
+    label = str(output.relative_to(root)) if output.is_relative_to(root) else str(output)
+    name, variant, selected = (match_target(config["targets"], label) if output.is_relative_to(root)
+                               else (None, None, False))
+    need(not any("symbol-ordering-file" in arg for arg in args), "build supplied an unadmitted orderfile")
+    base = Path(config["evidence"])
+    base.mkdir(parents=True, exist_ok=True)
+    phase = os.environ.get("ORDERFILE_LINK_PHASE", "build")
+    need(phase in ("build", "install"), "unknown RPM link phase")
+    relink = name in config.get("install_relinks", ())
+    product = selected and (phase == ("install" if relink else "build"))
+    record = {"output": label, "cwd": os.getcwd(), "argv": args, "soname": name,
+              "variant": variant, "selected": selected, "phase": phase, "deviations": []}
+    if name:
+        sopts = [word for i, word in enumerate(args) if i and args[i-1] in ("-soname","--soname","-h")]
+        sopts += [word.split("=", 1)[1] for word in args if word.startswith(("-soname=", "--soname="))]
+        need("-shared" in args and sopts == [name], "output rule differs from ELF link SONAME")
+    if selected:
+        need(phase == "build" or relink, "undeclared selected install link")
+        folder = base / name if product else base / "build-phase" / name
+        if not product:
+            folder.parent.mkdir(exist_ok=True)
+        folder.mkdir()  # Refuse a duplicate in either phase.
+        need(not any(word.startswith(("-Map", "--Map", "--reproduce")) for word in args),
+             "target already has competing evidence options")
+        stock = config.get("no_build_id_stock", {}).get(name)
+        flags, deviations = (([], []) if config["stage"] == "observe"
+                             else build_id_args(args, stock_sha256=stock))
+        record["deviations"] = deviations
+        if deviations:
+            record["stock_no_build_id_sha256"] = stock
+        if config["exclude"]:
+            require_no_icf(args)
+        args = [*args, *flags, "-Map=" + name + ".map", "--reproduce=" + str(folder / "link.tar")]
+        if config["stage"] == "entry":
+            args.extend(("--push-state", "--no-as-needed", config["recorder"], "--pop-state"))
+        if product and config["stage"] == "release" and name in config["orders"]:
+            order = Path(config["orders"][name])
+            args.append(ORDER + "=" + str(order))
+    record["actual_argv"] = args
+    record["linker"] = descriptor(real)
+    receipt = base / (uuid4().hex + ".json")
+    write(receipt, record)
+    if any(arg.startswith(ORDER) for arg in args):
+        print("ORDERFILE_LLD " + shlex.join([str(real), *args]), file=sys.stderr, flush=True)
+    result = subprocess.run([real, *args])
+    if result.returncode == 0 and output.is_file():
+        record["output_sha256"] = sha(output)
+    if result.returncode == 0 and selected:
+        shutil.copyfile(name + ".map", folder / (name + ".map"))
+        shutil.copyfile(output, folder / output.name)
+        record["elf"] = descriptor(folder / output.name)
+    record["exit"] = result.returncode
+    write(receipt, record)
+    return result.returncode
+
+
+if __name__ == "__main__":
+    raise SystemExit(run(sys.argv[1:]))

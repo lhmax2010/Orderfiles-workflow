@@ -1,0 +1,428 @@
+{
+  "type": "object",
+  "properties": {
+    "schema": {
+      "type": "string",
+      "minLength": 1,
+      "enum": [
+        "common-orderfile-package-v1"
+      ]
+    },
+    "package": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.+-]*$"
+    },
+    "spec": {
+      "type": "string",
+      "minLength": 1
+    },
+    "architecture": {
+      "type": "string",
+      "minLength": 1,
+      "enum": [
+        "armv7l",
+        "aarch64"
+      ]
+    },
+    "build_system": {
+      "type": "string",
+      "minLength": 1,
+      "enum": [
+        "meson",
+        "cmake",
+        "autotools",
+        "make"
+      ]
+    },
+    "targets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "soname": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.+-]*$"
+          },
+          "installed_variant": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.+-]*$"
+          },
+          "variants": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.+-]*$"
+                },
+                "output": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "output"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1
+          },
+          "install_path": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "soname",
+          "installed_variant",
+          "variants"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "workloads": {
+      "type": "object",
+      "properties": {
+        "TRAIN": {
+          "type": "object",
+          "properties": {
+            "argv": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            },
+            "inputs": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "path": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "sha256": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "^[a-f0-9]{64}$"
+                  }
+                },
+                "required": [
+                  "path",
+                  "sha256"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "oracle": {
+              "type": "string",
+              "minLength": 1,
+              "enum": [
+                "baseline-stdout",
+                "exit-and-stdout"
+              ]
+            },
+            "repetitions": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "stdout_sha256": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^(baseline|[a-f0-9]{64})$"
+            },
+            "environment": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "pattern": "^[A-Z][A-Z0-9_]*$"
+                  },
+                  "value": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "value"
+                ]
+              }
+            }
+          },
+          "required": [
+            "argv",
+            "inputs",
+            "oracle",
+            "repetitions",
+            "stdout_sha256"
+          ],
+          "additionalProperties": false
+        },
+        "HELD_OUT": {
+          "type": "object",
+          "properties": {
+            "argv": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            },
+            "inputs": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "path": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "sha256": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "^[a-f0-9]{64}$"
+                  }
+                },
+                "required": [
+                  "path",
+                  "sha256"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 0
+            },
+            "oracle": {
+              "type": "string",
+              "minLength": 1,
+              "enum": [
+                "baseline-stdout",
+                "exit-and-stdout"
+              ]
+            },
+            "repetitions": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "stdout_sha256": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^(baseline|[a-f0-9]{64})$"
+            },
+            "environment": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "pattern": "^[A-Z][A-Z0-9_]*$"
+                  },
+                  "value": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "value"
+                ]
+              }
+            }
+          },
+          "required": [
+            "argv",
+            "inputs",
+            "oracle",
+            "repetitions",
+            "stdout_sha256"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "TRAIN",
+        "HELD_OUT"
+      ],
+      "additionalProperties": false
+    },
+    "collection": {
+      "type": "string",
+      "minLength": 1,
+      "enum": [
+        "qemu-user",
+        "device-sdb",
+        "host-native"
+      ]
+    },
+    "policy": {
+      "type": "object",
+      "properties": {
+        "exclude_and_record": {
+          "type": "boolean"
+        },
+        "non_inline_limit_percent": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "strict_total_limit": {
+          "type": "boolean"
+        },
+        "alias_groups": {
+          "type": "boolean"
+        },
+        "comdat_prevailing": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "exclude_and_record",
+        "non_inline_limit_percent"
+      ],
+      "additionalProperties": false
+    },
+    "source_rpm_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "workload_setup": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "inputs",
+        "commands",
+        "packages"
+      ],
+      "properties": {
+        "inputs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sha256": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "required": [
+              "path",
+              "sha256"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "packages": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "commands": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "source_members": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "product_build_id_stock": {
+      "type": "object",
+      "required": [],
+      "properties": {},
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "build_id",
+          "packaged"
+        ],
+        "properties": {
+          "build_id": {
+            "type": "null"
+          },
+          "packaged": {
+            "type": "object",
+            "required": [
+              "path",
+              "sha256"
+            ],
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "package",
+    "spec",
+    "architecture",
+    "build_system",
+    "targets",
+    "workloads",
+    "collection",
+    "policy"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

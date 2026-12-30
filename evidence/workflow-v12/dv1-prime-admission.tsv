@@ -1,0 +1,21 @@
+check	result	baseline	observed
+board_and_boot	PASS	Confirmed board and image	Confirmed board and image; boot time 2026-12-22T09:51:26+00:00
+boot_stable	PASS	Same throughout audit	Same throughout audit
+uid	PASS	5001	5001
+root_mount	PASS	ro,relatime	ro,relatime
+remount	PASS	0 records	0 records
+kernel	PASS	Baseline kernel	Matches
+resident_apps	PASS	Three resident apps with one PID each	Three resident apps with one PID each
+stock_elf_sha256	PASS	8 targets	8/8 match
+stock_elf_smack	PASS	8 targets	8/8 match
+stock_nevra	PASS	24 packages	24/24 match
+stock_rpm_verify	PASS	24 package results	24/24 match
+hooks	PASS	11 original entries; only pinned additions allowed	11 original entries match; 0 known warm shader files present
+boot_race	PASS	Approved privilege checker proof	Only privilege-checker-integrity.service failed; direct checks 4/4 exit 0; database hashes 6/6 match
+HDMI-A-1	DIFF	connected / enabled	disconnected / disabled
+HDMI-A-2	PASS	disconnected / disabled	disconnected / disabled
+Writeback-1	PASS	unknown / disabled	unknown / disabled
+active_display	BLOCKED	1920x1080; timing 60 148500 1920 2008 2052 2200 1080 1084 1089 1125 0x48 0x5	No active connector; mode and timing unavailable
+display_cma_kib	OBSERVED	CmaTotal=327680; CmaFree=263392	CmaTotal=327680; CmaFree=268196
+root_windows	PASS	UID 5001 after each window	3 windows; all ended at UID 5001
+candidate_release_held_out_signing	NOT_RUN	Full admission PASS required	Stopped at active display gate

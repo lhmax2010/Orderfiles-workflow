@@ -1,0 +1,42 @@
+{
+  "milestone": "M4",
+  "status": "NO-GO",
+  "snapshot": "20261203.094314",
+  "source_rpm": "gstreamer-1.24.11-42.src.rpm",
+  "required_bytes": 44695962,
+  "required_sha256": "883b66c63534fd4861af215df921c7526ccda669f091c7e3b480259bfb74c16a",
+  "primary_sha256": "1f37405054c5f98b6df0b7625a5d716eed4444c026f30a1ce851d1816a52ac56",
+  "adjacent_snapshots": {
+    "20261209.132643": {
+      "bytes": 44695963,
+      "sha256": "fe29431ab20a5643dbc5c0ce7cf427f92b7bd04f32ee5b792e15ae30e8118a19"
+    },
+    "20261201.022643": {
+      "bytes": 44695964,
+      "sha256": "fd8d1324ca61ce6767cda7e9ea47b8196f2a6c92a79f075b7459de327dc96543"
+    }
+  },
+  "gbs_builds": 0,
+  "build_retries": 0,
+  "release_validations": 0,
+  "static_pages": "NOT_MEASURED",
+  "host_native_oracles": {
+    "TRAIN": {
+      "status": "PASS",
+      "stdout_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+      "processes": 2,
+      "observed_providers": 4
+    },
+    "HELD_OUT": {
+      "status": "PASS",
+      "stdout_sha256": "ff43e93761bb3b0ede8fc719acda4cc19866b58bd26fedcf461f628f11b2e857",
+      "processes": 2,
+      "observed_providers": 4
+    }
+  },
+  "framework_gaps": [
+    "per-target installation path for plugins",
+    "fork-before-exec observer collision",
+    "instrumented fork prefix without independent flush evidence"
+  ]
+}

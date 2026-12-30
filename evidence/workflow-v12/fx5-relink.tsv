@@ -1,0 +1,4 @@
+package	decision_order	producer	consumer	ordinary_sha256	relinked_sha256	byte_verdict
+dali3-adaptor	libdali3-adaptor.so.3 > libdali3-adaptor-application-normal.so > libdali3-adaptor-gles.so	libdali3-adaptor.so.3	libdali3-adaptor-application-normal.so	7a56f971e6389c8518b221a2453bde7b1e682855a8b4208c60db8cc742d09c2b	7a56f971e6389c8518b221a2453bde7b1e682855a8b4208c60db8cc742d09c2b	MATCH
+dali3-adaptor	libdali3-adaptor.so.3 > libdali3-adaptor-application-normal.so > libdali3-adaptor-gles.so	libdali3-adaptor.so.3	libdali3-adaptor-gles.so	7a56f971e6389c8518b221a2453bde7b1e682855a8b4208c60db8cc742d09c2b	7a56f971e6389c8518b221a2453bde7b1e682855a8b4208c60db8cc742d09c2b	MATCH
+dali3-ui-foundation	libdali3-ui-foundation.so.3 > libdali3-ui-components.so.3	libdali3-ui-foundation.so.3	libdali3-ui-components.so.3	f8febc676097420fd909771cab078a2fc9165ebbb2e540fa4a5e2297a11dbec5	f8febc676097420fd909771cab078a2fc9165ebbb2e540fa4a5e2297a11dbec5	MATCH

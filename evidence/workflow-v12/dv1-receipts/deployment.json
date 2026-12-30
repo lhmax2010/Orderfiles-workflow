@@ -1,0 +1,705 @@
+{
+  "group": [
+    {
+      "baseline": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/baseline.json",
+        "sha256": "a7554f6beb31cf8dc3230aa675ea5d84351b3b747d372864ed5d10655a2a7ea9"
+      },
+      "generated": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/generated.json",
+        "sha256": "20e570e663eaf64d5aa84255bcd74a82d807437a3c41ebe7ddb0d2881312da58"
+      },
+      "native": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/native/native.json",
+        "sha256": "b26f2dc341645923add61f7ecfc2f2d3709840e5c449316c6c5de01536b4910a"
+      },
+      "profile": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/profile.json",
+        "sha256": "ac07e2269b4faa282a936dfa7a1cf8e31dc59a433f2e852b6f2c8dfcbea7b80e"
+      },
+      "release": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/release.json",
+        "sha256": "8664440c8901cd57a8af8d52630970b28dfc7d35413c22943129632e70c2ad46"
+      },
+      "site": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/site.json",
+        "sha256": "41712bc067e66793a7d07e2bed64a59e7a2fd6e9389de43dc1def0f4cfa850dd"
+      }
+    },
+    {
+      "baseline": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/baseline.json",
+        "sha256": "27439acc7c96cdfa50c93f85c6805d5e286e83dda18e6e9dfb12f3fcadba594e"
+      },
+      "generated": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/generated.json",
+        "sha256": "60e157e27914c42e9d4faa6401ac9b50d49cbe5047c4e8eaf8de7d78ec987604"
+      },
+      "native": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/native/native.json",
+        "sha256": "d04b1de115ecb3f4a6094b3075ca147b6c61a44eb5768c6328de2c402b77755a"
+      },
+      "profile": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/profile.json",
+        "sha256": "ff4d3a58101621318aa3c65471a3b72658326509feada08f9ec66c429e09084b"
+      },
+      "release": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/release.json",
+        "sha256": "ad90fa7aebcd5936cca2ac525fcad0aff0a0da0f2151038b68ae0acbfbd0e29c"
+      },
+      "site": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/site.json",
+        "sha256": "d1fb05df687dab4538186da4800c4e179913b6fd5750fe62970c4a026c1c92ad"
+      }
+    },
+    {
+      "baseline": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/baseline.json",
+        "sha256": "00295420afa770f7c3fa7409d76cd1762ec87eef517daf3c4a7b73830c5308bb"
+      },
+      "generated": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/generated.json",
+        "sha256": "722b4d9104c32b6e1f7317327c5d7f1f878afe752e0f470894feacbe7580659d"
+      },
+      "native": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/native/native.json",
+        "sha256": "78f481dde98a07c2312e4296e589f56b2ac68ea4980cad957e7e562bc9dae5c6"
+      },
+      "profile": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/profile.json",
+        "sha256": "d70901fc27e0c4c46217de2fa0f6c4bbc963d4a3895696b42dbad23234a4c8c0"
+      },
+      "release": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/release.json",
+        "sha256": "0639ccaeaaf5d03fd35dd134b275fb50b24be539c88162c6a0e3dd9c1beef3bc"
+      },
+      "site": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/site.json",
+        "sha256": "2e4935fe451942df470443cf6b19ada042115372f3417e4cfa9dcbbf1dc79711"
+      }
+    },
+    {
+      "baseline": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/baseline.json",
+        "sha256": "2194dd771d1f15cd13863d8d905e13fb54f0962d96312e3d9aa8fbf67e755ef9"
+      },
+      "generated": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/generated.json",
+        "sha256": "52946ebb5a614530420fb614948efa2b061726a379b360e586d2c0c2193000ff"
+      },
+      "native": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/native/native.json",
+        "sha256": "6149094c115bc46e53e71615bccca6f078bfadc621ec2a02a33d07eb97849874"
+      },
+      "profile": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/profile.json",
+        "sha256": "5817cf096706b130824e9c7c45cc71f3e1caceaa9d22f117584f78dde4efb5ca"
+      },
+      "release": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/release.json",
+        "sha256": "57c61efe7daf6260397a8a6fb318cd9cc0a6277da065f856b224b36a1fb2b045"
+      },
+      "site": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/site.json",
+        "sha256": "26cafd7fafe90d60c8133619292dd3f5efae89554da673d6b25f48b7ddf41a83"
+      }
+    },
+    {
+      "baseline": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/baseline.json",
+        "sha256": "a7b180692ef201fc52f293c7be15b00d0c1750931c3e5266b77f9296121fb26f"
+      },
+      "generated": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/generated.json",
+        "sha256": "62b4d302f2d1179c351223909476db64925a7b5f54d2e702e7b370612025d733"
+      },
+      "native": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/native/native.json",
+        "sha256": "d1cb76abcd16fb84a0acd50ff42ba3b5fa32573c4fde190f01300089971f7944"
+      },
+      "profile": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/profile.json",
+        "sha256": "c10daf7545b3872b228c041ee78e944f2197199adce01e41bc48689b2c7b8853"
+      },
+      "release": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/release.json",
+        "sha256": "2ebcde116b17f76c5f5a766495e15d9c92bd04bc695bc0e1edcb5cac07ec87ca"
+      },
+      "site": {
+        "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/site.json",
+        "sha256": "12829e0fabe1d23e667393e02301b94cb816a62d63f2c84d6599225dd2d800f5"
+      }
+    }
+  ],
+  "hooks": {
+    "archive_sha256": "6a8cda675cc21da1caeedeed9a316187ae9cacc84dcd4b6851281b0e020f3f58",
+    "boot_id": "64887462-6d97-4aa5-a50f-6fe7ecd593bb",
+    "hooks": {
+      "entries": {
+        "/etc/device-sec-policy": {
+          "gid": 0,
+          "mode": 420,
+          "sha256": "dbbef9c229693989f7e9c4dda57ad819d0a51fbdb069cc8633c896df9486dd66",
+          "smack": {
+            "SMACK64": "_"
+          },
+          "type": "file",
+          "uid": 0
+        },
+        "/etc/ld.so.cache": {
+          "gid": 0,
+          "mode": 420,
+          "sha256": "4a14d524d66e4097b0b626f23919f5a47078c971d4ff0586781f465126f1e9e3",
+          "smack": {},
+          "type": "file",
+          "uid": 0
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader": {
+          "gid": 100,
+          "mode": 493,
+          "smack": {
+            "SMACK64": "User::App::Shared",
+            "SMACK64TRANSMUTE": "TRUE"
+          },
+          "type": "directory",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/custom": {
+          "gid": 100,
+          "mode": 493,
+          "smack": {
+            "SMACK64": "User::App::Shared",
+            "SMACK64TRANSMUTE": "TRUE"
+          },
+          "type": "directory",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal": {
+          "gid": 100,
+          "mode": 493,
+          "smack": {
+            "SMACK64": "User::App::Shared",
+            "SMACK64TRANSMUTE": "TRUE"
+          },
+          "type": "directory",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-COLOR_SHADER-29625.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "7192b2a2b164b4fab2debbd70773d51e9e5048ecfb6fa760ad6a782a7a5182cf",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-COLOR_SHADER_ROUNDED_BORDERLINE-28829.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "12c340f168bbe9bb74a2e5808da5bd544483123de02ae86638228997ba41ddd7",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-COLOR_SHADER_ROUNDED_CORNER-28767.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "3f3d00ad7840ca7d414a348522078751b1b96d383e890139184f7d40122b52be",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-COLOR_SHADER_ROUNDED_CORNER-29695.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "c8b305488b16201ae11ae4132a08f0d947940ec87f0de8757a658bb53de105a4",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-COLOR_SHADER_ROUNDED_CORNER_BLUR_EDGE-28817.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "1b9accc60093318eb48c53bacec636536b791d30e6e7b7d88c53e4be9eb6fe3f",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-IMAGE_SHADER-21578.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "1a880b9fabde9f4ddf91aa55d778d982b8accbf4b8c75e20c79f678ed90dd9d3",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-IMAGE_SHADER_ROUNDED_CORNER-21648.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "eaeb1ae403d6ff5db6e9a6b0dcfea5495895cfb1927edc7dffe2d2ddbb8967cb",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-NATIVE_IMAGE_SHADER-22135.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "d2d4dba60b161c8156627b3febb00e6041bef8d609da63b305229cd1c524a3ef",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-TEXT_SHADER_SINGLE_COLOR_TEXT-17318.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "55dd10f1f3fe7bd30144c932f1762828a8023ecf35f9b138f3383c327006132c",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-TEXT_SHADER_SINGLE_COLOR_TEXT-5168.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "55df6331acf57a74b874743b72b47a8110272a2bdff22ad0243247812d405eec",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        }
+      },
+      "links": {
+        "/home": "opt/usr/home"
+      },
+      "roots": {
+        "/etc/device-sec-policy": "/etc/device-sec-policy",
+        "/etc/ld.so.cache": "/etc/ld.so.cache",
+        "<PRIVATE_ROOT>/.cache/dali3_common_caches/shader": "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader"
+      }
+    },
+    "status": "PASS"
+  },
+  "inventory": {
+    "dali3": [
+      "/usr/lib/libdali3-core.so\tlrwxrwxrwx\tlibdali3-core.so.3",
+      "/usr/lib/libdali3-core.so.3\tlrwxrwxrwx\tlibdali3-core.so.3.0.0",
+      "/usr/lib/libdali3-core.so.3.0.0\t-rwxr-xr-x\t",
+      "/usr/share/licenses/dali3\tdrwxr-xr-x\t",
+      "/usr/share/licenses/dali3/LICENSE\t-rw-r--r--\t"
+    ],
+    "dali3-adaptor": [
+      "/usr/bin/dali3-reslog.sh\t-rw-r--r--\t",
+      "/usr/lib/libdali3-adaptor-application-component-based.so\t-rwxr-xr-x\t",
+      "/usr/lib/libdali3-adaptor-application-normal.so\t-rwxr-xr-x\t",
+      "/usr/lib/libdali3-adaptor-application-widget.so\t-rwxr-xr-x\t",
+      "/usr/lib/libdali3-adaptor-gl-window-addon.so\t-rwxr-xr-x\t",
+      "/usr/lib/libdali3-adaptor-gles.so\t-rwxr-xr-x\t",
+      "/usr/lib/libdali3-adaptor.so\tlrwxrwxrwx\tlibdali3-adaptor.so.3",
+      "/usr/lib/libdali3-adaptor.so.3\tlrwxrwxrwx\tlibdali3-adaptor.so.3.0.0",
+      "/usr/lib/libdali3-adaptor.so.3.0.0\t-rwxr-xr-x\t",
+      "/usr/lib/libdali3-file-download-plugin-curl.so\t-rwxr-xr-x\t",
+      "/usr/lib/libdali3-file-download-plugin-download-api.so\t-rwxr-xr-x\t",
+      "/usr/share/dali3/core/shaderbin\tdrwxr-xr-x\t",
+      "/usr/share/licenses/dali3-adaptor\tdrwxr-xr-x\t",
+      "/usr/share/licenses/dali3-adaptor/LICENSE\t-rw-r--r--\t",
+      "/usr/share/licenses/dali3-adaptor/LICENSE.BSD-3-Clause\t-rw-r--r--\t",
+      "/usr/share/licenses/dali3-adaptor/LICENSE.CC0-1.0\t-rw-r--r--\t",
+      "/usr/share/licenses/dali3-adaptor/LICENSE.MIT\t-rw-r--r--\t",
+      "/usr/share/licenses/dali3-adaptor/LICENSE.Unlicense\t-rw-r--r--\t",
+      "/usr/share/licenses/dali3-adaptor/LICENSE.Zlib\t-rw-r--r--\t"
+    ],
+    "dali3-csharp-binder": [
+      "/usr/lib/libdali3-csharp-binder-rive-animation.so\t-rwxr-xr-x\t",
+      "/usr/lib/libdali3-csharp-binder-widget-viewer-dali.so\t-rwxr-xr-x\t",
+      "/usr/lib/libdali3-csharp-binder.so\tlrwxrwxrwx\tlibdali3-csharp-binder.so.3",
+      "/usr/lib/libdali3-csharp-binder.so.3\tlrwxrwxrwx\tlibdali3-csharp-binder.so.3.0.0",
+      "/usr/lib/libdali3-csharp-binder.so.3.0.0\t-rwxr-xr-x\t",
+      "/usr/share/licenses/dali3-csharp-binder\tdrwxr-xr-x\t",
+      "/usr/share/licenses/dali3-csharp-binder/LICENSE\t-rw-r--r--\t",
+      "/usr/share/licenses/dali3-csharp-binder/LICENSE.Zlib\t-rw-r--r--\t"
+    ],
+    "dali3-toolkit": [
+      "/usr/lib/libdali3-toolkit-gles.so\t-rwxr-xr-x\t",
+      "/usr/lib/libdali3-toolkit.so\tlrwxrwxrwx\tlibdali3-toolkit.so.3",
+      "/usr/lib/libdali3-toolkit.so.3\tlrwxrwxrwx\tlibdali3-toolkit.so.3.0.0",
+      "/usr/lib/libdali3-toolkit.so.3.0.0\t-rwxr-xr-x\t",
+      "/usr/share/licenses/dali3-toolkit\tdrwxr-xr-x\t",
+      "/usr/share/licenses/dali3-toolkit/LICENSE\t-rw-r--r--\t",
+      "/usr/share/licenses/dali3-toolkit/LICENSE.MIT\t-rw-r--r--\t"
+    ],
+    "dali3-ui-components": [
+      "/usr/lib/libdali3-ui-components.so\tlrwxrwxrwx\tlibdali3-ui-components.so.3",
+      "/usr/lib/libdali3-ui-components.so.3\tlrwxrwxrwx\tlibdali3-ui-components.so.3.0.0",
+      "/usr/lib/libdali3-ui-components.so.3.0.0\t-rwxr-xr-x\t",
+      "/usr/share/dali3/ui/images/components/border\tdrwxr-xr-x\t",
+      "/usr/share/dali3/ui/images/components/border/close.png\t-rw-r--r--\t",
+      "/usr/share/dali3/ui/images/components/border/maximize.png\t-rw-r--r--\t",
+      "/usr/share/dali3/ui/images/components/border/minimize.png\t-rw-r--r--\t",
+      "/usr/share/dali3/ui/images/components/border/resize-bottom-left.png\t-rw-r--r--\t",
+      "/usr/share/dali3/ui/images/components/border/resize-bottom-right.png\t-rw-r--r--\t",
+      "/usr/share/dali3/ui/images/components/border/restore.png\t-rw-r--r--\t",
+      "/usr/share/dali3/ui/images/components/checkbox.json\t-rw-r--r--\t",
+      "/usr/share/dali3/ui/images/components/cursor_handler_drop_center.png\t-rw-r--r--\t",
+      "/usr/share/dali3/ui/images/components/ic_add.svg\t-rw-r--r--\t",
+      "/usr/share/dali3/ui/images/components/ic_more.svg\t-rw-r--r--\t",
+      "/usr/share/dali3/ui/images/components/ic_navi_back.svg\t-rw-r--r--\t",
+      "/usr/share/dali3/ui/images/components/radio-button.json\t-rw-r--r--\t",
+      "/usr/share/licenses/dali3-ui-components\tdrwxr-xr-x\t",
+      "/usr/share/licenses/dali3-ui-components/LICENSE\t-rw-r--r--\t",
+      "/usr/share/licenses/dali3-ui-components/LICENSE.md\t-rw-r--r--\t"
+    ],
+    "dali3-ui-foundation": [
+      "/usr/lib/libdali3-ui-foundation.so\tlrwxrwxrwx\tlibdali3-ui-foundation.so.3",
+      "/usr/lib/libdali3-ui-foundation.so.3\tlrwxrwxrwx\tlibdali3-ui-foundation.so.3.0.0",
+      "/usr/lib/libdali3-ui-foundation.so.3.0.0\t-rwxr-xr-x\t",
+      "/usr/share/dali3/ui/images/broken.png\t-rw-r--r--\t",
+      "/usr/share/dali3/ui/images/keyboard_focus.9.png\t-rw-r--r--\t",
+      "/usr/share/licenses/dali3-ui-foundation\tdrwxr-xr-x\t",
+      "/usr/share/licenses/dali3-ui-foundation/LICENSE\t-rw-r--r--\t",
+      "/usr/share/locale/ar/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/as/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/az/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/be_BY/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/bg/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/bn/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/bn_BD/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/ca/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/cs/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/da/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/de/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/el_GR/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/en/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/en_PH/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/en_US/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/es_ES/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/es_US/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/et/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/eu/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/fa/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/fi/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/fr/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/fr_CA/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/ga/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/gl/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/gu/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/hi/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/hr/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/hu/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/hy/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/id/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/is/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/it_IT/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/ja_JP/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/ka/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/kk/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/km/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/kn/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/ko_KR/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/ky_KG/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/lo/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/lt/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/lv/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/mk/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/ml/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/mn_MN/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/mr/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/ms/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/my_ZG/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/nb/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/ne/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/nl/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/or/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/pa/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/pl/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/pt_BR/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/pt_PT/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/ro/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/ru_RU/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/si/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/sk/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/sl/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/sr/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/sv/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/ta/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/te/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/tg_TJ/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/th/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/tk_TM/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/tl/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/tr_TR/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/uk/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/ur/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/uz/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/vi/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/zh_CN/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/zh_HK/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t",
+      "/usr/share/locale/zh_TW/LC_MESSAGES/dali3-ui-foundation.mo\t-rw-r--r--\t"
+    ]
+  },
+  "plan": {
+    "aliases": {
+      "libdali3-adaptor-application-normal.so": "/usr/lib/libdali3-adaptor-application-normal.so",
+      "libdali3-adaptor-gles.so": "/usr/lib/libdali3-adaptor-gles.so",
+      "libdali3-adaptor.so.3": "/usr/lib/libdali3-adaptor.so.3.0.0",
+      "libdali3-core.so.3": "/usr/lib/libdali3-core.so.3.0.0",
+      "libdali3-csharp-binder.so.3": "/usr/lib/libdali3-csharp-binder.so.3.0.0",
+      "libdali3-toolkit.so.3": "/usr/lib/libdali3-toolkit.so.3.0.0",
+      "libdali3-ui-components.so.3": "/usr/lib/libdali3-ui-components.so.3.0.0",
+      "libdali3-ui-foundation.so.3": "/usr/lib/libdali3-ui-foundation.so.3.0.0"
+    },
+    "boot_id": "64887462-6d97-4aa5-a50f-6fe7ecd593bb",
+    "display_baseline": {
+      "active": true,
+      "boot_id": "64887462-6d97-4aa5-a50f-6fe7ecd593bb",
+      "cma_kib": {
+        "CmaFree": 232636,
+        "CmaTotal": 327680
+      },
+      "connectors": {
+        "HDMI-A-1": {
+          "enabled": "enabled",
+          "status": "connected"
+        },
+        "HDMI-A-2": {
+          "enabled": "disabled",
+          "status": "disconnected"
+        },
+        "Writeback-1": {
+          "enabled": "disabled",
+          "status": "unknown"
+        }
+      },
+      "crtc": "pixelvalve-2",
+      "mode": "1920x1080",
+      "mode_source": "/sys/kernel/debug/dri/0/state",
+      "port": "HDMI-A-1",
+      "status": "PASS",
+      "timing": "60 148500 1920 2008 2052 2200 1080 1084 1089 1125 0x48 0x5"
+    },
+    "groups": [
+      {
+        "baseline": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/baseline.json",
+          "sha256": "a7554f6beb31cf8dc3230aa675ea5d84351b3b747d372864ed5d10655a2a7ea9"
+        },
+        "collected": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/collected.json",
+          "sha256": "1dfcc9a7a0695f2d225366f7a34c97c75eae8b6f5997f4357e5a8ca23a925be0"
+        },
+        "generated": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/generated.json",
+          "sha256": "20e570e663eaf64d5aa84255bcd74a82d807437a3c41ebe7ddb0d2881312da58"
+        },
+        "native": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/native/native.json",
+          "sha256": "b26f2dc341645923add61f7ecfc2f2d3709840e5c449316c6c5de01536b4910a"
+        },
+        "profile": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/profile.json",
+          "sha256": "ac07e2269b4faa282a936dfa7a1cf8e31dc59a433f2e852b6f2c8dfcbea7b80e"
+        },
+        "release": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/release.json",
+          "sha256": "8664440c8901cd57a8af8d52630970b28dfc7d35413c22943129632e70c2ad46"
+        },
+        "site": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/site.json",
+          "sha256": "41712bc067e66793a7d07e2bed64a59e7a2fd6e9389de43dc1def0f4cfa850dd"
+        },
+        "training": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/training.json",
+          "sha256": "38569deb30af9bed9c40423e074e509adf0fa8adc19bbafeeccb66fb516a65f5"
+        }
+      },
+      {
+        "baseline": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/baseline.json",
+          "sha256": "27439acc7c96cdfa50c93f85c6805d5e286e83dda18e6e9dfb12f3fcadba594e"
+        },
+        "collected": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/collected.json",
+          "sha256": "9044604f96c1053fd285a86b267494a544858281ec8fc8b72954e71f15c5f65b"
+        },
+        "generated": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/generated.json",
+          "sha256": "60e157e27914c42e9d4faa6401ac9b50d49cbe5047c4e8eaf8de7d78ec987604"
+        },
+        "native": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/native/native.json",
+          "sha256": "d04b1de115ecb3f4a6094b3075ca147b6c61a44eb5768c6328de2c402b77755a"
+        },
+        "profile": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/profile.json",
+          "sha256": "ff4d3a58101621318aa3c65471a3b72658326509feada08f9ec66c429e09084b"
+        },
+        "release": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/release.json",
+          "sha256": "ad90fa7aebcd5936cca2ac525fcad0aff0a0da0f2151038b68ae0acbfbd0e29c"
+        },
+        "site": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/site.json",
+          "sha256": "d1fb05df687dab4538186da4800c4e179913b6fd5750fe62970c4a026c1c92ad"
+        },
+        "training": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/training.json",
+          "sha256": "31ab4043ec380eeca36e97a8aab4e6f9080761af8cf61761ac61af620779adb0"
+        }
+      },
+      {
+        "baseline": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/baseline.json",
+          "sha256": "00295420afa770f7c3fa7409d76cd1762ec87eef517daf3c4a7b73830c5308bb"
+        },
+        "collected": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/collected.json",
+          "sha256": "bb0e37e62615d14dd9e440e9194fe8a80c033bb3e8a75e88e640a6afea653d0e"
+        },
+        "generated": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/generated.json",
+          "sha256": "722b4d9104c32b6e1f7317327c5d7f1f878afe752e0f470894feacbe7580659d"
+        },
+        "native": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/native/native.json",
+          "sha256": "78f481dde98a07c2312e4296e589f56b2ac68ea4980cad957e7e562bc9dae5c6"
+        },
+        "profile": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/profile.json",
+          "sha256": "d70901fc27e0c4c46217de2fa0f6c4bbc963d4a3895696b42dbad23234a4c8c0"
+        },
+        "release": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/release.json",
+          "sha256": "0639ccaeaaf5d03fd35dd134b275fb50b24be539c88162c6a0e3dd9c1beef3bc"
+        },
+        "site": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/site.json",
+          "sha256": "2e4935fe451942df470443cf6b19ada042115372f3417e4cfa9dcbbf1dc79711"
+        },
+        "training": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/training.json",
+          "sha256": "bd68ee83e16ea26f6c0b8c2d9ff3e25b82513c4da4250c4ad6976f9d2196c0d4"
+        }
+      },
+      {
+        "baseline": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/baseline.json",
+          "sha256": "2194dd771d1f15cd13863d8d905e13fb54f0962d96312e3d9aa8fbf67e755ef9"
+        },
+        "collected": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/collected.json",
+          "sha256": "bfae86e243a7edb237d68cdbce1ae62902b7553f13ef6e79124a25db1eddf08d"
+        },
+        "generated": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/generated.json",
+          "sha256": "52946ebb5a614530420fb614948efa2b061726a379b360e586d2c0c2193000ff"
+        },
+        "native": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/native/native.json",
+          "sha256": "6149094c115bc46e53e71615bccca6f078bfadc621ec2a02a33d07eb97849874"
+        },
+        "profile": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/profile.json",
+          "sha256": "5817cf096706b130824e9c7c45cc71f3e1caceaa9d22f117584f78dde4efb5ca"
+        },
+        "release": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/release.json",
+          "sha256": "57c61efe7daf6260397a8a6fb318cd9cc0a6277da065f856b224b36a1fb2b045"
+        },
+        "site": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/site.json",
+          "sha256": "26cafd7fafe90d60c8133619292dd3f5efae89554da673d6b25f48b7ddf41a83"
+        },
+        "training": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/training.json",
+          "sha256": "7aca717167378c59f53e9d3be4a8c95d0d0d0dd2f2170a9928d8c5f5f59f765e"
+        }
+      },
+      {
+        "baseline": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/baseline.json",
+          "sha256": "a7b180692ef201fc52f293c7be15b00d0c1750931c3e5266b77f9296121fb26f"
+        },
+        "collected": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/collected.json",
+          "sha256": "0d2b54a7786753afe84c02d9ec8f70a54c5e14878295a08f5103fc57a8035b0c"
+        },
+        "generated": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/generated.json",
+          "sha256": "62b4d302f2d1179c351223909476db64925a7b5f54d2e702e7b370612025d733"
+        },
+        "native": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/native/native.json",
+          "sha256": "d1cb76abcd16fb84a0acd50ff42ba3b5fa32573c4fde190f01300089971f7944"
+        },
+        "profile": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/profile.json",
+          "sha256": "c10daf7545b3872b228c041ee78e944f2197199adce01e41bc48689b2c7b8853"
+        },
+        "release": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/release.json",
+          "sha256": "2ebcde116b17f76c5f5a766495e15d9c92bd04bc695bc0e1edcb5cac07ec87ca"
+        },
+        "site": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/site.json",
+          "sha256": "12829e0fabe1d23e667393e02301b94cb816a62d63f2c84d6599225dd2d800f5"
+        },
+        "training": {
+          "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/training.json",
+          "sha256": "dc4e4f789f7f64cadb769c13cb502c672e1b2af76f4c030045cd22639f0ab578"
+        }
+      }
+    ],
+    "remaining_boot_retries": 3,
+    "route": "entry",
+    "stock_rpms": {
+      "dali3": {
+        "path": "<PRIVATE_ROOT>/m1-dali.nGFSzOCx/mirror/unified/armv7l/dali3-3.0.0-1.armv7l.rpm",
+        "sha256": "30faaa7665ed295948abca18c5c9ee67fbb723e664aeba501e64df672be1c51b"
+      },
+      "dali3-adaptor": {
+        "path": "<PRIVATE_ROOT>/m1-dali.nGFSzOCx/mirror/unified/armv7l/dali3-adaptor-3.0.0-1.armv7l.rpm",
+        "sha256": "3d70bd2d205846774477a5117047d281d61aaecfcb7e461033730f3ecd032f2d"
+      },
+      "dali3-csharp-binder": {
+        "path": "<PRIVATE_ROOT>/m1-dali.nGFSzOCx/mirror/unified/armv7l/dali3-csharp-binder-3.0.0-1.armv7l.rpm",
+        "sha256": "69054250c1abf04ffd35a8132775422557e12e222dfdab3dc3ef0a8b3d750d93"
+      },
+      "dali3-toolkit": {
+        "path": "<PRIVATE_ROOT>/m1-dali.nGFSzOCx/mirror/unified/armv7l/dali3-toolkit-3.0.0-1.armv7l.rpm",
+        "sha256": "693c0fff53692a752d7f0633d2c48a281b4184b69f441ec8e9c3ed8cb2f5814b"
+      },
+      "dali3-ui-components": {
+        "path": "<PRIVATE_ROOT>/m1-dali.nGFSzOCx/mirror/unified/armv7l/dali3-ui-components-3.0.0.11735-1.armv7l.rpm",
+        "sha256": "5ce47dfee1b2caa39c37d421b146fd4e0d5945da76b8728d2c8f4f84a51579dd"
+      },
+      "dali3-ui-foundation": {
+        "path": "<PRIVATE_ROOT>/m1-dali.nGFSzOCx/mirror/unified/armv7l/dali3-ui-foundation-3.0.0.11735-1.armv7l.rpm",
+        "sha256": "b0537a69c4b6ae5cd610813229629eff90781f74160cce4ff0b75bee60ee0b6f"
+      }
+    },
+    "warm_archive": {
+      "path": "<PRIVATE_ROOT>/m1-dali.nGFSzOCx/m2-r25-device-abba-timed/warmup/hooks-warm.tar",
+      "sha256": "6a8cda675cc21da1caeedeed9a316187ae9cacc84dcd4b6851281b0e020f3f58"
+    },
+    "warm_hooks": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/warm-hooks.json",
+      "sha256": "0a3a503dbb6874b740410e439463b749ca98a55ab8f3bf588160b6e8bc659e5f"
+    }
+  }
+}

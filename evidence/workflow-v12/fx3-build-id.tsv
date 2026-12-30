@@ -1,0 +1,9 @@
+package	elf	a	b	c	d_baseline	d_train_entry	d_release_entry	input_mode	qemu_sha256
+dali3	libdali3-core.so.3	PASS	PASS	PASS	PASS	PASS	PASS	byte-identical	cdfc34eccbfd6d46bca8983713845aa04bfb9c5505abb6e6ae6ea85bed6ef22e
+dali3-adaptor	libdali3-adaptor-application-normal.so	PASS	PASS	PASS	PASS	PASS	PASS	sibling-proof	cdfc34eccbfd6d46bca8983713845aa04bfb9c5505abb6e6ae6ea85bed6ef22e
+dali3-adaptor	libdali3-adaptor-gles.so	PASS	PASS	PASS	PASS	PASS	PASS	sibling-proof	cdfc34eccbfd6d46bca8983713845aa04bfb9c5505abb6e6ae6ea85bed6ef22e
+dali3-adaptor	libdali3-adaptor.so.3	PASS	PASS	PASS	PASS	PASS	PASS	byte-identical	cdfc34eccbfd6d46bca8983713845aa04bfb9c5505abb6e6ae6ea85bed6ef22e
+dali3-csharp-binder	libdali3-csharp-binder.so.3	PASS	PASS	PASS	PASS	PASS	PASS	byte-identical	cdfc34eccbfd6d46bca8983713845aa04bfb9c5505abb6e6ae6ea85bed6ef22e
+dali3-toolkit	libdali3-toolkit.so.3	PASS	PASS	PASS	PASS	PASS	PASS	byte-identical	cdfc34eccbfd6d46bca8983713845aa04bfb9c5505abb6e6ae6ea85bed6ef22e
+dali3-ui-foundation	libdali3-ui-components.so.3	PASS	PASS	PASS	PASS	PASS	PASS	sibling-proof	cdfc34eccbfd6d46bca8983713845aa04bfb9c5505abb6e6ae6ea85bed6ef22e
+dali3-ui-foundation	libdali3-ui-foundation.so.3	PASS	PASS	PASS	PASS	PASS	PASS	byte-identical	cdfc34eccbfd6d46bca8983713845aa04bfb9c5505abb6e6ae6ea85bed6ef22e

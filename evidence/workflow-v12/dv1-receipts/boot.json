@@ -1,0 +1,623 @@
+{
+  "candidate": {
+    "aliases": {
+      "/usr/lib/libdali3-adaptor-application-normal.so": "/usr/lib/libdali3-adaptor-application-normal.so",
+      "/usr/lib/libdali3-adaptor-gles.so": "/usr/lib/libdali3-adaptor-gles.so",
+      "/usr/lib/libdali3-adaptor.so.3": "/usr/lib/libdali3-adaptor.so.3.0.0",
+      "/usr/lib/libdali3-core.so.3": "/usr/lib/libdali3-core.so.3.0.0",
+      "/usr/lib/libdali3-csharp-binder.so.3": "/usr/lib/libdali3-csharp-binder.so.3.0.0",
+      "/usr/lib/libdali3-toolkit.so.3": "/usr/lib/libdali3-toolkit.so.3.0.0",
+      "/usr/lib/libdali3-ui-components.so.3": "/usr/lib/libdali3-ui-components.so.3.0.0",
+      "/usr/lib/libdali3-ui-foundation.so.3": "/usr/lib/libdali3-ui-foundation.so.3.0.0"
+    },
+    "apps": {
+      "ise-default-dali": [
+        784
+      ],
+      "org.tizen.homescreen": [
+        1056
+      ],
+      "org.tizen.systemui": [
+        1035
+      ]
+    },
+    "boot_id": "6065bc09-633d-4a11-ba76-8d08e61f81f2",
+    "elf": {
+      "/usr/lib/libdali3-adaptor-application-normal.so": [
+        "66fe288102ddaf425c51786c7b5cd182c4831bc46e3f5f3a5f11b8acc37cfcc8",
+        {
+          "access": "_"
+        }
+      ],
+      "/usr/lib/libdali3-adaptor-gles.so": [
+        "a55c66aacbc329bab60a3fafe0c4c384d9f9dbc8c0e0ddbfc1fdc437ad4593be",
+        {
+          "access": "_"
+        }
+      ],
+      "/usr/lib/libdali3-adaptor.so.3.0.0": [
+        "07e54350b589c15ff573ada746f404310b445121786c80ff8000a1a0377ca696",
+        {
+          "access": "_"
+        }
+      ],
+      "/usr/lib/libdali3-core.so.3.0.0": [
+        "3c80b9c756d99c22ce57a687f6c97175c1b9d81d1fcc7fb53fd08523b47865b7",
+        {
+          "access": "_"
+        }
+      ],
+      "/usr/lib/libdali3-csharp-binder.so.3.0.0": [
+        "897fdc112e868002c2db69168a42b548a2542a1a2b7e79ecc1db0727fef5d789",
+        {
+          "access": "_"
+        }
+      ],
+      "/usr/lib/libdali3-toolkit.so.3.0.0": [
+        "0c4116e9129913798f6600c842fa89febdfafc6b7b24f9d6dfd81c2843040a70",
+        {
+          "access": "_"
+        }
+      ],
+      "/usr/lib/libdali3-ui-components.so.3.0.0": [
+        "d2906aafe1b550ec2b15446e8d912813b49fd11b0760af0a6989e446fb325cef",
+        {
+          "access": "_"
+        }
+      ],
+      "/usr/lib/libdali3-ui-foundation.so.3.0.0": [
+        "4ce4bb2301f9fe91129faea7d48034089484f4c33b53f0397197922423c37b78",
+        {
+          "access": "_"
+        }
+      ]
+    },
+    "elf_differences": [
+      "/usr/lib/libdali3-adaptor-application-normal.so",
+      "/usr/lib/libdali3-adaptor-gles.so",
+      "/usr/lib/libdali3-adaptor.so.3.0.0",
+      "/usr/lib/libdali3-core.so.3.0.0",
+      "/usr/lib/libdali3-csharp-binder.so.3.0.0",
+      "/usr/lib/libdali3-toolkit.so.3.0.0",
+      "/usr/lib/libdali3-ui-components.so.3.0.0",
+      "/usr/lib/libdali3-ui-foundation.so.3.0.0"
+    ],
+    "failed_unit_policy": "PRIVILEGE_CHECKER_BOOT_RACE",
+    "failed_units": [
+      "privilege-checker-integrity.service"
+    ],
+    "hooks": {
+      "entries": {
+        "/etc/device-sec-policy": {
+          "gid": 0,
+          "mode": 420,
+          "sha256": "dbbef9c229693989f7e9c4dda57ad819d0a51fbdb069cc8633c896df9486dd66",
+          "smack": {
+            "SMACK64": "_"
+          },
+          "type": "file",
+          "uid": 0
+        },
+        "/etc/ld.so.cache": {
+          "gid": 0,
+          "mode": 420,
+          "sha256": "4a14d524d66e4097b0b626f23919f5a47078c971d4ff0586781f465126f1e9e3",
+          "smack": {},
+          "type": "file",
+          "uid": 0
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader": {
+          "gid": 100,
+          "mode": 493,
+          "smack": {
+            "SMACK64": "User::App::Shared",
+            "SMACK64TRANSMUTE": "TRUE"
+          },
+          "type": "directory",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/custom": {
+          "gid": 100,
+          "mode": 493,
+          "smack": {
+            "SMACK64": "User::App::Shared",
+            "SMACK64TRANSMUTE": "TRUE"
+          },
+          "type": "directory",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal": {
+          "gid": 100,
+          "mode": 493,
+          "smack": {
+            "SMACK64": "User::App::Shared",
+            "SMACK64TRANSMUTE": "TRUE"
+          },
+          "type": "directory",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-COLOR_SHADER-29625.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "7192b2a2b164b4fab2debbd70773d51e9e5048ecfb6fa760ad6a782a7a5182cf",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-COLOR_SHADER_ROUNDED_BORDERLINE-28829.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "12c340f168bbe9bb74a2e5808da5bd544483123de02ae86638228997ba41ddd7",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-COLOR_SHADER_ROUNDED_CORNER-28767.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "3f3d00ad7840ca7d414a348522078751b1b96d383e890139184f7d40122b52be",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-COLOR_SHADER_ROUNDED_CORNER-29695.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "c8b305488b16201ae11ae4132a08f0d947940ec87f0de8757a658bb53de105a4",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-COLOR_SHADER_ROUNDED_CORNER_BLUR_EDGE-28817.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "1b9accc60093318eb48c53bacec636536b791d30e6e7b7d88c53e4be9eb6fe3f",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-IMAGE_SHADER-21578.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "1a880b9fabde9f4ddf91aa55d778d982b8accbf4b8c75e20c79f678ed90dd9d3",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-IMAGE_SHADER_ROUNDED_CORNER-21648.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "eaeb1ae403d6ff5db6e9a6b0dcfea5495895cfb1927edc7dffe2d2ddbb8967cb",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-NATIVE_IMAGE_SHADER-22135.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "d2d4dba60b161c8156627b3febb00e6041bef8d609da63b305229cd1c524a3ef",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-TEXT_SHADER_SINGLE_COLOR_TEXT-17318.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "55dd10f1f3fe7bd30144c932f1762828a8023ecf35f9b138f3383c327006132c",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        },
+        "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader/internal/3-0-0-TEXT_SHADER_SINGLE_COLOR_TEXT-5168.shader": {
+          "gid": 100,
+          "mode": 420,
+          "sha256": "55df6331acf57a74b874743b72b47a8110272a2bdff22ad0243247812d405eec",
+          "smack": {
+            "SMACK64": "User::App::Shared"
+          },
+          "type": "file",
+          "uid": 5001
+        }
+      },
+      "links": {
+        "/home": "opt/usr/home"
+      },
+      "roots": {
+        "/etc/device-sec-policy": "/etc/device-sec-policy",
+        "/etc/ld.so.cache": "/etc/ld.so.cache",
+        "<PRIVATE_ROOT>/.cache/dali3_common_caches/shader": "/opt/usr<PRIVATE_ROOT>/.cache/dali3_common_caches/shader"
+      }
+    },
+    "image": "tizen-unified-toolchain_20261209.132643_tizen-headed-armv7l",
+    "kernel": "6.12.80-arm-rpi4-v7l",
+    "nevra_missing": [],
+    "packages": {
+      "dali2": "dali2-0:3.0.0-1.armv7l",
+      "dali2-adaptor": "dali2-adaptor-0:3.0.0-1.armv7l",
+      "dali2-csharp-binder": "dali2-csharp-binder-0:3.0.0-1.armv7l",
+      "dali2-csharp-binder-scene3d": "dali2-csharp-binder-scene3d-0:3.0.0-1.armv7l",
+      "dali2-physics-2d": "dali2-physics-2d-0:3.0.0-1.armv7l",
+      "dali2-physics-3d": "dali2-physics-3d-0:3.0.0-1.armv7l",
+      "dali2-scene3d": "dali2-scene3d-0:3.0.0-1.armv7l",
+      "dali2-toolkit": "dali2-toolkit-0:3.0.0-1.armv7l",
+      "dali2-toolkit-resources_720x1280": "dali2-toolkit-resources_720x1280-0:3.0.0-1.armv7l",
+      "dali2-ui-components": "dali2-ui-components-0:3.0.0.11735-1.armv7l",
+      "dali2-ui-foundation": "dali2-ui-foundation-0:3.0.0.11735-1.armv7l",
+      "dali2-usd-loader": "dali2-usd-loader-0:3.0.0-1.armv7l",
+      "dali3": "dali3-0:3.0.0-1.armv7l",
+      "dali3-adaptor": "dali3-adaptor-0:3.0.0-1.armv7l",
+      "dali3-csharp-binder": "dali3-csharp-binder-0:3.0.0-1.armv7l",
+      "dali3-csharp-binder-scene3d": "dali3-csharp-binder-scene3d-0:3.0.0-1.armv7l",
+      "dali3-physics-2d": "dali3-physics-2d-0:3.0.0-1.armv7l",
+      "dali3-physics-3d": "dali3-physics-3d-0:3.0.0-1.armv7l",
+      "dali3-scene3d": "dali3-scene3d-0:3.0.0-1.armv7l",
+      "dali3-toolkit": "dali3-toolkit-0:3.0.0-1.armv7l",
+      "dali3-toolkit-resources_720x1280": "dali3-toolkit-resources_720x1280-0:3.0.0-1.armv7l",
+      "dali3-ui-components": "dali3-ui-components-0:3.0.0.11735-1.armv7l",
+      "dali3-ui-foundation": "dali3-ui-foundation-0:3.0.0.11735-1.armv7l",
+      "dali3-usd-loader": "dali3-usd-loader-0:3.0.0-1.armv7l"
+    },
+    "privilege_checker": {
+      "boot_id": "6065bc09-633d-4a11-ba76-8d08e61f81f2",
+      "checks": {
+        "policy": {
+          "argv": [
+            "/usr/share/privilege-manager/policy_db_updater.sh",
+            "--check"
+          ],
+          "exit": 0,
+          "output": "Running as unit: run-u176.service\nFinished with result: success\nMain processes terminated with: code=exited/status=0\nService runtime: 92ms"
+        },
+        "policy_backup": {
+          "argv": [
+            "/usr/share/privilege-manager/check-integrity",
+            "/usr/share/privilege-manager/.policy.db.bkup"
+          ],
+          "exit": 0,
+          "output": "Running as unit: run-u179.service\nFinished with result: success\nMain processes terminated with: code=exited/status=0\nService runtime: 32ms"
+        },
+        "privacy": {
+          "argv": [
+            "/usr/share/privilege-manager/privacy_db_updater.sh",
+            "--check"
+          ],
+          "exit": 0,
+          "output": "Running as unit: run-u177.service\nFinished with result: success\nMain processes terminated with: code=exited/status=0\nService runtime: 62ms"
+        },
+        "privacy_backup": {
+          "argv": [
+            "/usr/share/privilege-manager/check-integrity",
+            "/usr/share/privilege-manager/.privacy.db.bkup"
+          ],
+          "exit": 0,
+          "output": "Running as unit: run-u180.service\nFinished with result: success\nMain processes terminated with: code=exited/status=0\nService runtime: 24ms"
+        }
+      },
+      "commands_sha256": "5b88db77b50ff090a7b0628e4f474d3c4b8761346f54f5d1c8e1a0be9346e628",
+      "failed_units": [
+        "privilege-checker-integrity.service"
+      ],
+      "observed_sha256": {
+        "/opt/dbspace/.policy.db": "c2943300c605b7c11a033527fe03caa3536da348a11271ccb34f68698a7bb776",
+        "/opt/dbspace/.policy.db-failed": "c2943300c605b7c11a033527fe03caa3536da348a11271ccb34f68698a7bb776",
+        "/opt/dbspace/.policy.db.bak": "c2943300c605b7c11a033527fe03caa3536da348a11271ccb34f68698a7bb776",
+        "/opt/dbspace/.privacy.db": "1d7c2285fa0b9ad5e0f9280af359c72ab6ebabe1ab642929ffeb0e772922e63e",
+        "/opt/dbspace/.privacy.db-failed": "1d7c2285fa0b9ad5e0f9280af359c72ab6ebabe1ab642929ffeb0e772922e63e",
+        "/opt/dbspace/.privacy.db.bak": "1d7c2285fa0b9ad5e0f9280af359c72ab6ebabe1ab642929ffeb0e772922e63e"
+      },
+      "pinned_sha256": {
+        "/opt/dbspace/.policy.db": "c2943300c605b7c11a033527fe03caa3536da348a11271ccb34f68698a7bb776",
+        "/opt/dbspace/.policy.db-failed": "c2943300c605b7c11a033527fe03caa3536da348a11271ccb34f68698a7bb776",
+        "/opt/dbspace/.policy.db.bak": "c2943300c605b7c11a033527fe03caa3536da348a11271ccb34f68698a7bb776",
+        "/opt/dbspace/.privacy.db": "1d7c2285fa0b9ad5e0f9280af359c72ab6ebabe1ab642929ffeb0e772922e63e",
+        "/opt/dbspace/.privacy.db-failed": "1d7c2285fa0b9ad5e0f9280af359c72ab6ebabe1ab642929ffeb0e772922e63e",
+        "/opt/dbspace/.privacy.db.bak": "1d7c2285fa0b9ad5e0f9280af359c72ab6ebabe1ab642929ffeb0e772922e63e"
+      },
+      "status": "PRIVILEGE_CHECKER_BOOT_RACE"
+    },
+    "root_mount": "ro",
+    "root_mount_line": "/dev/mmcblk0p2 / ext4 ro,relatime 0 0",
+    "rpm_verify": {
+      "dali2": {
+        "output": [
+          "missing     /usr/share/licenses/dali2",
+          "missing   l /usr/share/licenses/dali2/LICENSE"
+        ],
+        "rc": 1
+      },
+      "dali2-adaptor": {
+        "output": [
+          "missing     /usr/share/licenses/dali2-adaptor",
+          "missing   l /usr/share/licenses/dali2-adaptor/LICENSE"
+        ],
+        "rc": 1
+      },
+      "dali2-csharp-binder": {
+        "output": [
+          "missing     /usr/share/licenses/dali2-csharp-binder",
+          "missing   l /usr/share/licenses/dali2-csharp-binder/LICENSE",
+          "missing   l /usr/share/licenses/dali2-csharp-binder/LICENSE.Zlib"
+        ],
+        "rc": 1
+      },
+      "dali2-csharp-binder-scene3d": {
+        "output": [],
+        "rc": 0
+      },
+      "dali2-physics-2d": {
+        "output": [
+          "missing     /usr/share/licenses/dali2-physics-2d",
+          "missing   l /usr/share/licenses/dali2-physics-2d/LICENSE"
+        ],
+        "rc": 1
+      },
+      "dali2-physics-3d": {
+        "output": [
+          "missing     /usr/share/licenses/dali2-physics-3d",
+          "missing   l /usr/share/licenses/dali2-physics-3d/LICENSE"
+        ],
+        "rc": 1
+      },
+      "dali2-scene3d": {
+        "output": [
+          "missing     /usr/share/licenses/dali2-scene3d",
+          "missing   l /usr/share/licenses/dali2-scene3d/LICENSE"
+        ],
+        "rc": 1
+      },
+      "dali2-toolkit": {
+        "output": [
+          "missing     /usr/share/licenses/dali2-toolkit",
+          "missing   l /usr/share/licenses/dali2-toolkit/LICENSE"
+        ],
+        "rc": 1
+      },
+      "dali2-toolkit-resources_720x1280": {
+        "output": [],
+        "rc": 0
+      },
+      "dali2-ui-components": {
+        "output": [
+          "missing     /usr/share/licenses/dali2-ui-components",
+          "missing   l /usr/share/licenses/dali2-ui-components/LICENSE"
+        ],
+        "rc": 1
+      },
+      "dali2-ui-foundation": {
+        "output": [
+          "missing     /usr/share/licenses/dali2-ui-foundation",
+          "missing   l /usr/share/licenses/dali2-ui-foundation/LICENSE"
+        ],
+        "rc": 1
+      },
+      "dali2-usd-loader": {
+        "output": [
+          "missing     /usr/share/licenses/dali2-usd-loader",
+          "missing   l /usr/share/licenses/dali2-usd-loader/LICENSE"
+        ],
+        "rc": 1
+      },
+      "dali3": {
+        "output": [
+          "missing     /usr/share/licenses/dali3",
+          "missing   l /usr/share/licenses/dali3/LICENSE"
+        ],
+        "rc": 1
+      },
+      "dali3-adaptor": {
+        "output": [
+          "missing     /usr/share/licenses/dali3-adaptor",
+          "missing   l /usr/share/licenses/dali3-adaptor/LICENSE",
+          "missing   l /usr/share/licenses/dali3-adaptor/LICENSE.BSD-3-Clause",
+          "missing   l /usr/share/licenses/dali3-adaptor/LICENSE.CC0-1.0",
+          "missing   l /usr/share/licenses/dali3-adaptor/LICENSE.MIT",
+          "missing   l /usr/share/licenses/dali3-adaptor/LICENSE.Unlicense",
+          "missing   l /usr/share/licenses/dali3-adaptor/LICENSE.Zlib"
+        ],
+        "rc": 1
+      },
+      "dali3-csharp-binder": {
+        "output": [
+          "missing     /usr/share/licenses/dali3-csharp-binder",
+          "missing   l /usr/share/licenses/dali3-csharp-binder/LICENSE",
+          "missing   l /usr/share/licenses/dali3-csharp-binder/LICENSE.Zlib"
+        ],
+        "rc": 1
+      },
+      "dali3-csharp-binder-scene3d": {
+        "output": [],
+        "rc": 0
+      },
+      "dali3-physics-2d": {
+        "output": [
+          "missing     /usr/share/licenses/dali3-physics-2d",
+          "missing   l /usr/share/licenses/dali3-physics-2d/LICENSE",
+          "missing   l /usr/share/licenses/dali3-physics-2d/LICENSE.MIT"
+        ],
+        "rc": 1
+      },
+      "dali3-physics-3d": {
+        "output": [
+          "missing     /usr/share/licenses/dali3-physics-3d",
+          "missing   l /usr/share/licenses/dali3-physics-3d/LICENSE",
+          "missing   l /usr/share/licenses/dali3-physics-3d/LICENSE.Zlib"
+        ],
+        "rc": 1
+      },
+      "dali3-scene3d": {
+        "output": [
+          "missing     /usr/share/licenses/dali3-scene3d",
+          "missing   l /usr/share/licenses/dali3-scene3d/LICENSE",
+          "missing   l /usr/share/licenses/dali3-scene3d/LICENSE.Unlicense"
+        ],
+        "rc": 1
+      },
+      "dali3-toolkit": {
+        "output": [
+          "missing     /usr/share/licenses/dali3-toolkit",
+          "missing   l /usr/share/licenses/dali3-toolkit/LICENSE",
+          "missing   l /usr/share/licenses/dali3-toolkit/LICENSE.MIT"
+        ],
+        "rc": 1
+      },
+      "dali3-toolkit-resources_720x1280": {
+        "output": [
+          "missing     /usr/share/dali3/toolkit/styles/720x1280/dali-toolkit-default-theme.json",
+          "missing     /usr/share/dali3/toolkit/styles/720x1280/images",
+          "missing     /usr/share/dali3/toolkit/styles/720x1280/images/IoT-selection-popup-background.9.webp",
+          "missing     /usr/share/dali3/toolkit/styles/720x1280/images/IoT-selection-popup-border.9.webp",
+          "missing     /usr/share/dali3/toolkit/styles/720x1280/images/cursor_handler_drop_center.webp",
+          "missing     /usr/share/dali3/toolkit/styles/720x1280/images/selection_handle_drop_left.webp",
+          "missing     /usr/share/dali3/toolkit/styles/720x1280/images/selection_handle_drop_right.webp"
+        ],
+        "rc": 1
+      },
+      "dali3-ui-components": {
+        "output": [
+          "missing     /usr/share/licenses/dali3-ui-components",
+          "missing   l /usr/share/licenses/dali3-ui-components/LICENSE",
+          "missing   l /usr/share/licenses/dali3-ui-components/LICENSE.md"
+        ],
+        "rc": 1
+      },
+      "dali3-ui-foundation": {
+        "output": [
+          "missing     /usr/share/licenses/dali3-ui-foundation",
+          "missing   l /usr/share/licenses/dali3-ui-foundation/LICENSE"
+        ],
+        "rc": 1
+      },
+      "dali3-usd-loader": {
+        "output": [
+          "missing     /usr/share/licenses/dali3-usd-loader",
+          "missing   l /usr/share/licenses/dali3-usd-loader/LICENSE"
+        ],
+        "rc": 1
+      }
+    },
+    "serial": "<DEVICE_SERIAL>",
+    "uid": 5001
+  },
+  "display": {
+    "active": true,
+    "boot_id": "6065bc09-633d-4a11-ba76-8d08e61f81f2",
+    "cma_kib": {
+      "CmaFree": 263432,
+      "CmaTotal": 327680
+    },
+    "connectors": {
+      "HDMI-A-1": {
+        "enabled": "enabled",
+        "status": "connected"
+      },
+      "HDMI-A-2": {
+        "enabled": "disabled",
+        "status": "disconnected"
+      },
+      "Writeback-1": {
+        "enabled": "disabled",
+        "status": "unknown"
+      }
+    },
+    "crtc": "pixelvalve-2",
+    "mode": "1920x1080",
+    "mode_source": "/sys/kernel/debug/dri/0/state",
+    "port": "HDMI-A-1",
+    "status": "PASS",
+    "timing": "60 148500 1920 2008 2052 2200 1080 1084 1089 1125 0x48 0x5"
+  },
+  "readiness": {
+    "boot_id": "6065bc09-633d-4a11-ba76-8d08e61f81f2",
+    "failed_unit_policy": "PRIVILEGE_CHECKER_BOOT_RACE",
+    "failed_units": [
+      "privilege-checker-integrity.service"
+    ],
+    "image": "tizen-unified-toolchain_20261209.132643_tizen-headed-armv7l",
+    "privilege_checker": {
+      "boot_id": "6065bc09-633d-4a11-ba76-8d08e61f81f2",
+      "checks": {
+        "policy": {
+          "argv": [
+            "/usr/share/privilege-manager/policy_db_updater.sh",
+            "--check"
+          ],
+          "exit": 0,
+          "output": "Running as unit: run-u176.service\nFinished with result: success\nMain processes terminated with: code=exited/status=0\nService runtime: 92ms"
+        },
+        "policy_backup": {
+          "argv": [
+            "/usr/share/privilege-manager/check-integrity",
+            "/usr/share/privilege-manager/.policy.db.bkup"
+          ],
+          "exit": 0,
+          "output": "Running as unit: run-u179.service\nFinished with result: success\nMain processes terminated with: code=exited/status=0\nService runtime: 32ms"
+        },
+        "privacy": {
+          "argv": [
+            "/usr/share/privilege-manager/privacy_db_updater.sh",
+            "--check"
+          ],
+          "exit": 0,
+          "output": "Running as unit: run-u177.service\nFinished with result: success\nMain processes terminated with: code=exited/status=0\nService runtime: 62ms"
+        },
+        "privacy_backup": {
+          "argv": [
+            "/usr/share/privilege-manager/check-integrity",
+            "/usr/share/privilege-manager/.privacy.db.bkup"
+          ],
+          "exit": 0,
+          "output": "Running as unit: run-u180.service\nFinished with result: success\nMain processes terminated with: code=exited/status=0\nService runtime: 24ms"
+        }
+      },
+      "commands_sha256": "5b88db77b50ff090a7b0628e4f474d3c4b8761346f54f5d1c8e1a0be9346e628",
+      "failed_units": [
+        "privilege-checker-integrity.service"
+      ],
+      "observed_sha256": {
+        "/opt/dbspace/.policy.db": "c2943300c605b7c11a033527fe03caa3536da348a11271ccb34f68698a7bb776",
+        "/opt/dbspace/.policy.db-failed": "c2943300c605b7c11a033527fe03caa3536da348a11271ccb34f68698a7bb776",
+        "/opt/dbspace/.policy.db.bak": "c2943300c605b7c11a033527fe03caa3536da348a11271ccb34f68698a7bb776",
+        "/opt/dbspace/.privacy.db": "1d7c2285fa0b9ad5e0f9280af359c72ab6ebabe1ab642929ffeb0e772922e63e",
+        "/opt/dbspace/.privacy.db-failed": "1d7c2285fa0b9ad5e0f9280af359c72ab6ebabe1ab642929ffeb0e772922e63e",
+        "/opt/dbspace/.privacy.db.bak": "1d7c2285fa0b9ad5e0f9280af359c72ab6ebabe1ab642929ffeb0e772922e63e"
+      },
+      "pinned_sha256": {
+        "/opt/dbspace/.policy.db": "c2943300c605b7c11a033527fe03caa3536da348a11271ccb34f68698a7bb776",
+        "/opt/dbspace/.policy.db-failed": "c2943300c605b7c11a033527fe03caa3536da348a11271ccb34f68698a7bb776",
+        "/opt/dbspace/.policy.db.bak": "c2943300c605b7c11a033527fe03caa3536da348a11271ccb34f68698a7bb776",
+        "/opt/dbspace/.privacy.db": "1d7c2285fa0b9ad5e0f9280af359c72ab6ebabe1ab642929ffeb0e772922e63e",
+        "/opt/dbspace/.privacy.db-failed": "1d7c2285fa0b9ad5e0f9280af359c72ab6ebabe1ab642929ffeb0e772922e63e",
+        "/opt/dbspace/.privacy.db.bak": "1d7c2285fa0b9ad5e0f9280af359c72ab6ebabe1ab642929ffeb0e772922e63e"
+      },
+      "status": "PRIVILEGE_CHECKER_BOOT_RACE"
+    },
+    "root_mount": "ro",
+    "root_mount_line": "/dev/mmcblk0p2 / ext4 ro,relatime 0 0",
+    "serial": "<DEVICE_SERIAL>",
+    "uid": 5001
+  },
+  "remount": {
+    "boot_id": "6065bc09-633d-4a11-ba76-8d08e61f81f2",
+    "local_fs_active_us": 11456165,
+    "records": [],
+    "status": "PASS"
+  }
+}

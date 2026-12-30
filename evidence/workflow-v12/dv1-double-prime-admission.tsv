@@ -1,0 +1,16 @@
+check	result	reading
+confirmed_boot	PASS	2026-12-22T09:51:26+00:00
+display_port	PASS	HDMI-A-1 connected / enabled
+display_mode	PASS	1920x1080
+display_active_timing	PASS	60 148500 1920 2008 2052 2200 1080 1084 1089 1125 0x48 0x5
+stock_boots_and_retries	0/0	No controlled reboot or boot retry
+transport_retries	PASS	0
+root_mount_and_uid	PASS	ro,relatime / UID 5001
+remount	PASS	0 records
+stock_elf_and_smack	PASS	8 matched
+stock_nevra_and_rpm_verify	PASS	24 matched
+stock_hooks	PASS	11 original entries match, 0 pinned shader files present
+resident_apps	PASS	3 apps with one PID each
+boot_race	PASS	4 direct checks and 6 database digests match
+root_windows	PASS	5 read-only windows all returned to UID 5001
+candidate_rpm_or_workload	NOT_RUN	Host retained Build ID (b) failed before deployment

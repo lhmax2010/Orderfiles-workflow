@@ -1,0 +1,73 @@
+{
+  "schema": "common-orderfile-package-v1",
+  "package": "dali3-ui-foundation",
+  "spec": "packaging/dali-ui.spec",
+  "architecture": "armv7l",
+  "build_system": "cmake",
+  "targets": [
+    {
+      "soname": "libdali3-ui-foundation.so.3",
+      "installed_variant": "product",
+      "install_path": "usr/lib/libdali3-ui-foundation.so.3",
+      "variants": [
+        {
+          "name": "product",
+          "output": "*/build/tizen/dali-ui-foundation/libdali3-ui-foundation.so.3.0.0"
+        }
+      ]
+    },
+    {
+      "soname": "libdali3-ui-components.so.3",
+      "installed_variant": "product",
+      "install_path": "usr/lib/libdali3-ui-components.so.3",
+      "variants": [
+        {
+          "name": "product",
+          "output": "*/build/tizen/dali-ui-components/libdali3-ui-components.so.3.0.0"
+        }
+      ]
+    }
+  ],
+  "collection": "device-sdb",
+  "workloads": {
+    "TRAIN": {
+      "argv": [
+        "/usr/bin/app_launcher",
+        "-s",
+        "org.tizen.ise-default-dali-setting",
+        "org.tizen.NUIGadgetViewer"
+      ],
+      "inputs": [],
+      "oracle": "baseline-stdout",
+      "repetitions": 2,
+      "stdout_sha256": "baseline"
+    },
+    "HELD_OUT": {
+      "argv": [
+        "/usr/bin/app_launcher",
+        "-s",
+        "org.tizen.NUIGadgetViewer",
+        "org.tizen.ise-default-dali-setting"
+      ],
+      "inputs": [],
+      "oracle": "baseline-stdout",
+      "repetitions": 1,
+      "stdout_sha256": "baseline"
+    }
+  },
+  "policy": {
+    "exclude_and_record": true,
+    "non_inline_limit_percent": 2
+  },
+  "source_rpm_sha256": "e8178a762d4aeaa2e705cf505e0ccda0cfc3d52dc73858c3afd05e155e76ab45",
+  "source_members": [
+    {
+      "path": "packaging/dali-ui.spec",
+      "sha256": "a6cf872cd762c70694e350cbb602e78100bc4f811cf18f5d29ad7ce941ddd324"
+    },
+    {
+      "path": "packaging/dali3-ui-foundation-3.0.0.11735.tar.gz",
+      "sha256": "4c3d7aafa7742f993800541bc42df9519449287720ed2f58250f840f99b0ff8a"
+    }
+  ]
+}

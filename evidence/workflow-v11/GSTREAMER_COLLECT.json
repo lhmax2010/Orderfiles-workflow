@@ -1,0 +1,54 @@
+{
+  "entry": {
+    "HELD_OUT": {
+      "oracle": "PASS",
+      "processes": 1,
+      "providers": 4,
+      "stdout_sha256": "ff43e93761bb3b0ede8fc719acda4cc19866b58bd26fedcf461f628f11b2e857",
+      "unique_observed": {
+        "libgstaudio-1.0.so.0": 72,
+        "libgstaudioconvert.so": 17,
+        "libgstaudiotestsrc.so": 6,
+        "libgstreamer-1.0.so.0": 1008
+      }
+    },
+    "TRAIN": {
+      "oracle": "PASS",
+      "processes": 1,
+      "providers": 4,
+      "stdout_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+      "unique_observed": {
+        "libgstaudio-1.0.so.0": 68,
+        "libgstaudioconvert.so": 17,
+        "libgstaudiotestsrc.so": 20,
+        "libgstreamer-1.0.so.0": 1009
+      }
+    }
+  },
+  "temporal": {
+    "HELD_OUT": {
+      "oracle": "PASS",
+      "processes": 1,
+      "providers": 4,
+      "stdout_sha256": "ff43e93761bb3b0ede8fc719acda4cc19866b58bd26fedcf461f628f11b2e857",
+      "unique_observed": {
+        "libgstaudio-1.0.so.0": 72,
+        "libgstaudioconvert.so": 17,
+        "libgstaudiotestsrc.so": 6,
+        "libgstreamer-1.0.so.0": 999
+      }
+    },
+    "TRAIN": {
+      "oracle": "PASS",
+      "processes": 1,
+      "providers": 4,
+      "stdout_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+      "unique_observed": {
+        "libgstaudio-1.0.so.0": 68,
+        "libgstaudioconvert.so": 17,
+        "libgstaudiotestsrc.so": 20,
+        "libgstreamer-1.0.so.0": 1001
+      }
+    }
+  }
+}

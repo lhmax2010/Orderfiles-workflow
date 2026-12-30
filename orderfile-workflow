@@ -1,0 +1,31 @@
+#!/usr/bin/env python3
+"""Offline Common Orderfile Workflow entry point."""
+from pathlib import Path
+import sys
+
+root = Path(__file__).resolve().parent
+sys.dont_write_bytecode = True
+sys.path[:0] = [str(root / "workflow/v1"), str(root / "workflow/generic")]
+if sys.argv[1:2] == ["v12"]:
+    sys.path.insert(0, str(root / "workflow/v12"))
+    from commands import main as v12_main
+    raise SystemExit(v12_main(sys.argv[2:]))
+if sys.argv[1:2] == ["selftest"]:
+    sys.path.insert(0,str(root/"tests"))
+    from selftest import main
+else:
+    from cli import main
+
+if sys.argv[1:2] == ["baseline"] and "--repair-from" in sys.argv:
+    sys.path.insert(0, str(root / "tools"))
+    from resume_verified_baseline import resume
+    recovered = resume(sys.argv[2:])
+    if recovered is None:
+        raise SystemExit(0)
+    sys.argv[2:] = recovered
+status = main()
+if status == 0 and sys.argv[1:2] == ["report"]:
+    sys.path.insert(0,str(root/"tools"))
+    from product_evidence import publish
+    publish()
+raise SystemExit(status)

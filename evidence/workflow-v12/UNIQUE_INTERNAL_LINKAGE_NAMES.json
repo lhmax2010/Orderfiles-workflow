@@ -1,0 +1,24 @@
+{
+  "deviation": "UNIQUE_INTERNAL_LINKAGE_NAMES",
+  "retained_proof_sha256": "c6d10053e4ba6a479ab67082a40cd3b2bbdcea7837d1f7296f7e51c5568df13f",
+  "status": "PASS",
+  "targets": {
+    "libgstcoreelements.so": {
+      "matched_objects": 25,
+      "renamed_functions": 492,
+      "unchanged_allocated_sections": 1374,
+      "unchanged_relocations": 14600
+    },
+    "libgstplayback.so": {
+      "matched_objects": 18,
+      "renamed_functions": 633,
+      "unchanged_allocated_sections": 1643,
+      "unchanged_relocations": 25589
+    }
+  },
+  "unchanged_other_libraries": {
+    "elf": 8,
+    "packaged_elf": 8
+  },
+  "verified_flag_scope_objects": 43
+}

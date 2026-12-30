@@ -1,0 +1,8 @@
+{
+  "schema": "common-package-adapters-v1",
+  "adapters": {
+    "eina": "packages.eina.fresh_adapter",
+    "ffmpeg": "packages.ffmpeg.fresh_adapter",
+    "libphonenumber": "packages.libphonenumber.fresh_adapter"
+  }
+}

@@ -1,0 +1,12 @@
+check	result	detail
+board_lock	PASS	Both configured locks acquired and released
+target_identity	PASS	Approved board serial and stock image identity match
+root_mount	PASS	Read-only root
+sdb_uid	PASS	5001
+boot_continuity	BLOCKED	Observed boot differs from the last verified stock boot and has no matching retained receipt
+stock_elf_smack_nevra_rpm_hooks	NOT_RUN	Stopped at boot continuity
+candidate_deployment_and_boot	NOT_RUN	No RPM transaction or reboot requested
+held_out	NOT_RUN	No application started
+stock_restoration	NOT_RUN	Read-only admission left the observed state unchanged
+validate_report_sign	NOT_RUN	No candidate HELD_OUT or stock restoration receipt
+reboots_retries_root_windows	0/0/0	No controlled reboot, transport retry or elevated window

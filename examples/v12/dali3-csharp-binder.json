@@ -1,0 +1,62 @@
+{
+  "schema": "common-orderfile-package-v1",
+  "package": "dali3-csharp-binder",
+  "spec": "packaging/dali-csharp-binder.spec",
+  "architecture": "armv7l",
+  "build_system": "cmake",
+  "targets": [
+    {
+      "soname": "libdali3-csharp-binder.so.3",
+      "installed_variant": "product",
+      "install_path": "usr/lib/libdali3-csharp-binder.so.3",
+      "variants": [
+        {
+          "name": "product",
+          "output": "*/build/tizen/libdali3-csharp-binder.so.3.0.0"
+        }
+      ]
+    }
+  ],
+  "collection": "device-sdb",
+  "workloads": {
+    "TRAIN": {
+      "argv": [
+        "/usr/bin/app_launcher",
+        "-s",
+        "org.tizen.ise-default-dali-setting",
+        "org.tizen.NUIGadgetViewer"
+      ],
+      "inputs": [],
+      "oracle": "baseline-stdout",
+      "repetitions": 2,
+      "stdout_sha256": "baseline"
+    },
+    "HELD_OUT": {
+      "argv": [
+        "/usr/bin/app_launcher",
+        "-s",
+        "org.tizen.NUIGadgetViewer",
+        "org.tizen.ise-default-dali-setting"
+      ],
+      "inputs": [],
+      "oracle": "baseline-stdout",
+      "repetitions": 1,
+      "stdout_sha256": "baseline"
+    }
+  },
+  "policy": {
+    "exclude_and_record": true,
+    "non_inline_limit_percent": 2
+  },
+  "source_rpm_sha256": "ab65da7d9052b51ad77096b95a204b4c4eff9c9f8f1420df71520d5c9becda9a",
+  "source_members": [
+    {
+      "path": "packaging/dali-csharp-binder.spec",
+      "sha256": "d2dd482e113e93d0ec88400bdc0cd853cadb838845e50f5573c3fc9b051a5ae8"
+    },
+    {
+      "path": "packaging/dali3-csharp-binder-3.0.0.tar.xz",
+      "sha256": "bd493c4b21f56cf19d8e9635d8bfec7612bc318e1e96b240b0751a31e1aa21a6"
+    }
+  ]
+}

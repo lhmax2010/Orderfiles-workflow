@@ -1,0 +1,42 @@
+{
+  "entry": {
+    "auxiliary_links": 228,
+    "bound_objects": {
+      "libgstaudio-1.0.so.0": 29,
+      "libgstaudioconvert.so": 2,
+      "libgstaudiotestsrc.so": 1,
+      "libgstreamer-1.0.so.0": 81
+    },
+    "compiles": 1375,
+    "gbs": 1,
+    "instrumented_objects": 113,
+    "status": "PASS",
+    "training_build_ids": {
+      "libgstaudio-1.0.so.0": "12b36b262072dda9cc96d2d945875225866958a7",
+      "libgstaudioconvert.so": "4b3813805d9e1a53df5bf37ef53fff6be5f6c330",
+      "libgstaudiotestsrc.so": "1b3d447f19af46b89242515b9b2407bc171f1c21",
+      "libgstreamer-1.0.so.0": "438cb99ab5d5f66687a87943bc7a36b9fcba7141"
+    },
+    "unselected_variants": 0
+  },
+  "temporal": {
+    "auxiliary_links": 228,
+    "bound_objects": {
+      "libgstaudio-1.0.so.0": 29,
+      "libgstaudioconvert.so": 2,
+      "libgstaudiotestsrc.so": 1,
+      "libgstreamer-1.0.so.0": 81
+    },
+    "compiles": 1375,
+    "gbs": 1,
+    "instrumented_objects": 113,
+    "status": "PASS",
+    "training_build_ids": {
+      "libgstaudio-1.0.so.0": "f78738631fe7d14d29e670e1f72b3df03ccfb6d1",
+      "libgstaudioconvert.so": "491e9c43826afd4628ee4fe10b88f524cfbfcaeb",
+      "libgstaudiotestsrc.so": "a21cbe8704e71d6d6bd305e1a8497d01fedd4c71",
+      "libgstreamer-1.0.so.0": "8118deaf6f912e66e326d3c4e8d4689c76160768"
+    },
+    "unselected_variants": 0
+  }
+}

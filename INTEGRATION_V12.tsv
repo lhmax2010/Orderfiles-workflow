@@ -1,0 +1,32 @@
+能力	研究来源文件（相对研究分类）	交付目标	离线测试或验收	状态	说明
+SDB 的 CRLF 规整	rpi4-dali-gst/dali/device-m2/measure.py	workflow/v1/device_sdb.py	test_device_v12.py；device_sdb_selftest.py	合入	统一在文本 shell 输出边界处理
+systemd 查询禁分页	gstreamer-playback/device-m4/measure.py	workflow/v1/device_sdb.py	test_device_v12.py；device_sdb_selftest.py	合入	含暂存脚本，缺少 --no-pager 时拒绝下发
+dlog 四位和五位 PID	rpi4-dali-gst/dali/device-m2/metrics_m2.py；rpi4-dali-gst/usb/summarize.py	workflow/v12/metrics.py；sample_trial.sh	test_device_v12.py	合入	支持 P 后可选空格，保留 PID 与 OF_START 绑定
+显示器准入和 CMA	rpi4-dali-gst/dali/train_display.py；gstreamer-playback/device-m4/measure.py	workflow/v12/display.py	test_device_v12.py	合入	唯一连接且启用的端口，分辨率显式配置
+remount 审计	rpi4-dali-gst/dali/remount_audit.py	workflow/v12/remount.py	test_device_v12.py	合入	仅开机记录和经核对的安装窗口可归因
+BOOT_RACE 直接证明	rpi4-dali-gst/dali/train_device.py	workflow/v1/privilege_boot.py	device_sdb_selftest.py	已有	只允许单一检查器失败且四项退出码、数据库 SHA 均吻合
+失败单位诊断和限额重试	rpi4-dali-gst/dali/device-m2/boot_retry_m2.py	workflow/v12/boot_gate.py	test_device_v12.py	合入	失败单位归属、ELF/NEVRA、挂载与显示验收
+stock hook 备份和恢复	rpi4-dali-gst/dali/device-m2/measure.py	workflow/v1/device_sdb.py；workflow/v12/physical.py	test_device_v12.py；device_sdb_selftest.py	合入	设备采集从 stock 子目录恢复，保留原始档
+应用运行时缓存预热	rpi4-dali-gst/dali/device-m2/warm_hooks_m2.py	workflow/v12/warm_cache.py；workflow/v1/device_hooks.py	test_device_v12.py	合入	记录 SHA、UID/GID、mode 和 SMACK，收尾验证原始 stock
+真机训练与取回	rpi4-dali-gst/dali/train_device.py；train_display.py	workflow/v12/display.py；physical.py；workflow/v1/collect.py	test_device_v12.py；device_sdb_selftest.py	合入	带屏安装、workload、稳定 profile、完整恢复
+Entry recorder 的 helper RPM	rpi4-dali-gst/dali/train_device.py	workflow/v12/helper_rpm.py	test_device_v12.py	合入	构建前绑定 worker ELF，写入 RPM 后复核负载
+开机内服务重启测量	gstreamer-playback/device-m4/measure.py	workflow/v12/physical.py	test_device_v12.py	合入	核对健康服务的新 PID、出生时钟及同一 boot
+开机为单位的 ABBA 和漂移	rpi4-dali-gst/dali/device-m2/abba_m2.py	workflow/v12/physical.py；metrics.py	test_device_v12.py	合入	固定序列、开机中位数、完整样本与精确双侧检验
+设备内首帧与定时快照	rpi4-dali-gst/dali/device-m2/timed_sample_m2.py；sample_trial.sh	workflow/v12/sample_timer.py；sample_trial.sh	test_device_v12.py	合入	脚本 SHA、PID、快照范围与源码日志一致
+MISSED 补测和限额	rpi4-dali-gst/dali/device-m2/missed_m2.py	workflow/v12/trial_budget.py；physical.py	test_device_v12.py	合入	同序号补测一次，与首帧超时共用限额
+按库启用唯一内部链接名	gstreamer-playback/run_p4.py；unique_internal.py	workflow/generic/unique_linkage.py；commands.py	test_naming_v12.py；evidence/workflow-v12/UNIQUE_INTERNAL_LINKAGE_NAMES.json	合入	构建系统按目标加旗标，证明机器字节、重定位、外部符号和未选库不变
+共享 RPM 中回退用 A	rpi4-dali-gst/dali/finish_r24.py；gstreamer-playback/p4_release.py	workflow/v12/catalog.py；workflow/v1/stages.py	test_prevailing_comdat.py；test_workflow_v11.py	合入	按实际共享负载比较未签发库与 A 的 SHA
+PROVEN_ALIAS_GROUP	rpi4-dali-gst/dali/generate_r24.py	workflow/generic/alias_groups.py；exclusion_policy.py	test_alias_groups.py；test_alias_exclusions.py	已有	保留独立训练、候选身份与落位门禁
+COMDAT_PREVAILING_UNIQUE	rpi4-dali-gst/dali/generate_r24.py	workflow/generic/comdat.py；exclusion_policy.py	test_prevailing_comdat.py	已有	唯一存活和全闭包同名符号反例
+严格重复符号处置	gstreamer-s4/generate_4c.py；gstreamer-playback/p4_generation.py	workflow/generic/identity.py；exclusion_policy.py	test_local_duplicate_exclusion.py；OFFLINE_REPLAY_V12.tsv	合入	补回严格的 TU 绑定/编译器运行时 archive 证明，UNKNOWN 和两项 2% 规则保持
+编译时钟固定	rpi4-dali-gst/dali/check_baseline.py	workflow/v1/source_clock.py；cc-wrapper	source_clock_selftest.py	已有	保留 UTC/KST 与多时间戳冲突门禁
+Build ID 补齐	rpi4-dali-gst/dali/check_baseline.py	workflow/v1/build_id_gate.py	build_id_gate_selftest.py	已有	(a)–(d) 和已带 Build ID 的原门禁
+CMake 安装期改写和重链接	rpi4-dali-gst/dali/release_r24.py	workflow/v1/cmake_deployment.py；injection.py；workflow/generic/identity.py	cmake_deployment_selftest.py；test_cmake_depfile_target.py	已有	仅许可有证据的 RPATH 修改和目标重链接
+同轮 DSO 接口门禁	gstreamer-playback/p4_release.py	workflow/generic/dso_interface.py；multi_dso.py	test_multi_dso.py	已有	保持 SONAME 和动态接口契约
+独立 GBS 布局重放脚本	performance-sprint/build-layout.sh	workflow/generic/gbs_replay.py；gbs-layout/	test_python_compat.py；独立树验收	合入	内置通用包装脚本与 spec，保留闭包验证
+DALi 和 GStreamer 配置及 workload	rpi4-dali-gst/dali/profiles；gstreamer-playback/device-m4；rpi4-dali-gst/usb/README.md	examples/v12/	test_device_v12.py；设备示例 Schema 验证	合入	仅公开命令契约与示例，无设备地址和私有轨迹
+单轮研究编排	gstreamer-playback/run_p4.py；rpi4-dali-gst/dali/finish_r24.py；report_stop.py	—	对照审查	不合入	硬编码轮次、目录、设备或结果整理逻辑
+USB 特定媒体和私有采集数据	rpi4-dali-gst/usb/playback.py；summarize.py	—	对照审查	不合入	具体介质、原始日志和专用证据脚本保留在研究包
+单名标记多个热副本	gstreamer-playback/run_p3.py	—	签发目录重放	不合入	本次签发名单未启用这一早期策略，继续默认拒绝
+上游 wheel 的复制分发	原交付树第三方依赖	workflow/v1/cli.py	固定 SHA 离线依赖和独立树回归	不合入	原版 wheel 仍按旧摘要使用，由内网离线提供
+RPM 逐文件归属的批准包范围	GStreamer 开机内和 DALi 严格收据复审	workflow/v1/device_sdb.py:check_rpm_package_scope；workflow/v12/measurement_gate.py；tools/verify_device_receipts.py	test_fx10_rpm.py	合入	在线与严格离线共用，校验每臂及 stock 的 RPM 包集合和两个 DALi 部署阶段的归属清单

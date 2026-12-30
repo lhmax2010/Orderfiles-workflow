@@ -1,0 +1,106 @@
+{
+  "rpm_tmpdir": "/srv/orderfile/scratch/rpm-tmp",
+  "architecture": "armv7l",
+  "gbs_profile": "profile.product",
+  "gbs_conf": "/srv/orderfile/config/gbs.conf",
+  "locks": [
+    "/srv/orderfile/locks/heavy-stage.lock",
+    "/srv/orderfile/locks/host-gbs.lock"
+  ],
+  "limits": {
+    "disk_gib": 50,
+    "memory_gib": 10,
+    "io_full_avg60": 20
+  },
+  "runpath_dirs": [],
+  "tools": {
+    "lld": {
+      "version": "SITE_TOOL_VERSION",
+      "sha256": "REPLACE_WITH_APPROVED_HOST_DIGEST"
+    },
+    "llvm_profdata": {
+      "version": "SITE_TOOL_VERSION",
+      "sha256": "REPLACE_WITH_APPROVED_HOST_DIGEST"
+    },
+    "objdump": {
+      "version": "SITE_TOOL_VERSION",
+      "sha256": "REPLACE_WITH_APPROVED_HOST_DIGEST"
+    },
+    "clang": {
+      "version": "SITE_TOOL_VERSION",
+      "sha256": "REPLACE_WITH_APPROVED_HOST_DIGEST"
+    },
+    "readelf": {
+      "version": "REPLACE_WITH_SITE_VERSION",
+      "sha256": "REPLACE_WITH_APPROVED_HOST_DIGEST"
+    },
+    "qemu": {
+      "version": "REPLACE_WITH_SITE_VERSION",
+      "sha256": "REPLACE_WITH_APPROVED_HOST_DIGEST"
+    }
+  },
+  "guest_lld": {
+    "path": "/usr/bin/ld.lld",
+    "sha256": "REPLACE_WITH_APPROVED_WORKER_DIGEST",
+    "version": "SITE_PRODUCT_VERSION"
+  },
+  "guest_compilers": {
+    "cc": {
+      "path": "/usr/bin/clang",
+      "sha256": "REPLACE_WITH_APPROVED_WORKER_DIGEST",
+      "names": [
+        "cc",
+        "armv7l-tizen-linux-gnueabi-clang"
+      ],
+      "version": "SITE_PRODUCT_VERSION"
+    },
+    "cxx": {
+      "path": "/usr/bin/clang++",
+      "sha256": "REPLACE_WITH_APPROVED_WORKER_DIGEST",
+      "names": [
+        "c++",
+        "armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      "version": "SITE_PRODUCT_VERSION"
+    }
+  },
+  "compiler_rt": {
+    "rpm_sha256": "REPLACE_WITH_APPROVED_RPM_DIGEST",
+    "guest_path": "/usr/lib/clang/22/lib/linux/libclang_rt.profile-arm.a",
+    "archive_sha256": "REPLACE_WITH_APPROVED_ARCHIVE_DIGEST",
+    "version": "SITE_PRODUCT_VERSION"
+  },
+  "product_build_id_stock": {},
+  "device_release_receipts": {},
+  "unique_linkage_proofs": {},
+  "device_display_mode": "1920x1080",
+  "privilege_checker": {
+    "commands": {
+      "policy": [
+        "/usr/share/privilege-manager/policy_db_updater.sh",
+        "--check"
+      ],
+      "privacy": [
+        "/usr/share/privilege-manager/privacy_db_updater.sh",
+        "--check"
+      ],
+      "policy_backup": [
+        "/usr/share/privilege-manager/check-integrity",
+        "/usr/share/privilege-manager/.policy.db.bkup"
+      ],
+      "privacy_backup": [
+        "/usr/share/privilege-manager/check-integrity",
+        "/usr/share/privilege-manager/.privacy.db.bkup"
+      ]
+    },
+    "commands_sha256": "5b88db77b50ff090a7b0628e4f474d3c4b8761346f54f5d1c8e1a0be9346e628",
+    "database_sha256": {
+      "/opt/dbspace/.policy.db": "REPLACE_WITH_APPROVED_DATABASE_DIGEST",
+      "/opt/dbspace/.policy.db.bak": "REPLACE_WITH_APPROVED_DATABASE_DIGEST",
+      "/opt/dbspace/.policy.db-failed": "REPLACE_WITH_APPROVED_DATABASE_DIGEST",
+      "/opt/dbspace/.privacy.db": "REPLACE_WITH_APPROVED_DATABASE_DIGEST",
+      "/opt/dbspace/.privacy.db.bak": "REPLACE_WITH_APPROVED_DATABASE_DIGEST",
+      "/opt/dbspace/.privacy.db-failed": "REPLACE_WITH_APPROVED_DATABASE_DIGEST"
+    }
+  }
+}

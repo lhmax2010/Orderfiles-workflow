@@ -1,0 +1,62 @@
+{
+  "schema": "common-orderfile-package-v1",
+  "package": "dali3",
+  "spec": "packaging/dali.spec",
+  "architecture": "armv7l",
+  "build_system": "cmake",
+  "targets": [
+    {
+      "soname": "libdali3-core.so.3",
+      "installed_variant": "product",
+      "install_path": "usr/lib/libdali3-core.so.3",
+      "variants": [
+        {
+          "name": "product",
+          "output": "*/build/tizen/libdali3-core.so.3.0.0"
+        }
+      ]
+    }
+  ],
+  "collection": "device-sdb",
+  "workloads": {
+    "TRAIN": {
+      "argv": [
+        "/usr/bin/app_launcher",
+        "-s",
+        "org.tizen.ise-default-dali-setting",
+        "org.tizen.NUIGadgetViewer"
+      ],
+      "inputs": [],
+      "oracle": "baseline-stdout",
+      "repetitions": 2,
+      "stdout_sha256": "baseline"
+    },
+    "HELD_OUT": {
+      "argv": [
+        "/usr/bin/app_launcher",
+        "-s",
+        "org.tizen.NUIGadgetViewer",
+        "org.tizen.ise-default-dali-setting"
+      ],
+      "inputs": [],
+      "oracle": "baseline-stdout",
+      "repetitions": 1,
+      "stdout_sha256": "baseline"
+    }
+  },
+  "policy": {
+    "exclude_and_record": true,
+    "non_inline_limit_percent": 2
+  },
+  "source_rpm_sha256": "16a88a446018e3e48103c71aeaba53716ac43ffcb644a98542ab85175952fb2e",
+  "source_members": [
+    {
+      "path": "packaging/dali.spec",
+      "sha256": "b3067e53d42fe6015787cd2a18e166264ce6eb9cd6e5d9db2f8aae9cdeb80247"
+    },
+    {
+      "path": "packaging/dali3-3.0.0.tar.gz",
+      "sha256": "010b73e335e5284a5ef0160df239781356ee111dc2f416df1eee54a9d96a8607"
+    }
+  ]
+}

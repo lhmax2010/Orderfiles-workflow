@@ -1,0 +1,65 @@
+{
+  "schema": "common-orderfile-package-v1",
+  "package": "efl",
+  "spec": "packaging/efl.spec",
+  "architecture": "armv7l",
+  "build_system": "meson",
+  "targets": [
+    {
+      "soname": "libeina.so.1",
+      "installed_variant": "ordinary",
+      "variants": [
+        {
+          "name": "ordinary",
+          "output": "*/src/lib/eina/libeina.so.1*"
+        }
+      ]
+    }
+  ],
+  "workloads": {
+    "TRAIN": {
+      "argv": [
+        "/of-tools/eina-oracle",
+        "phase1-lib-eina"
+      ],
+      "inputs": [],
+      "oracle": "exit-and-stdout",
+      "repetitions": 1,
+      "stdout_sha256": "b9c7b074b636c1d38f4e80a9358ce46da64bcca8dde68327dc7e76544367749f"
+    },
+    "HELD_OUT": {
+      "argv": [
+        "/of-tools/eina-oracle",
+        "held-out-string"
+      ],
+      "inputs": [],
+      "oracle": "exit-and-stdout",
+      "repetitions": 1,
+      "stdout_sha256": "b9c7b074b636c1d38f4e80a9358ce46da64bcca8dde68327dc7e76544367749f"
+    }
+  },
+  "collection": "qemu-user",
+  "policy": {
+    "exclude_and_record": false,
+    "non_inline_limit_percent": 2
+  },
+  "workload_setup": {
+    "inputs": [
+      {
+        "path": "workflow/v1/workloads/eina/oracle.c",
+        "sha256": "5e3fa243d5d056949e263450f3293220ab832a7030ee913ba4d17d96aa56e836"
+      }
+    ],
+    "commands": [
+      [
+        "cc",
+        "-O2",
+        "/of-source/oracle.c",
+        "-l:libeina.so.1",
+        "-o",
+        "eina-oracle"
+      ]
+    ],
+    "packages": []
+  }
+}

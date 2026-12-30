@@ -1,0 +1,6 @@
+source	check	result	detail
+ABBA-double-prime	candidate_installed_elf	PASS	8 ELF hashes across 5 Release boots
+ABBA-double-prime	stock_restore	PASS	Stock snapshots agree on the board, image, UID, mounts, NEVRA, ELF and SMACK, RPM verification, and hooks
+ABBA-double-prime	candidate_application	OBSERVED	org.tizen.ise-default-dali-setting (30 launches)
+R22	held_out	TRAINING_BOOT	org.tizen.NUIGadgetViewer, org.tizen.ise-default-dali-setting
+device_release	retained_signing	NO-GO	missing candidate HELD_OUT receipt

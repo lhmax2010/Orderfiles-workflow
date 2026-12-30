@@ -1,0 +1,14 @@
+route	artifact	verdict	scope	and_basis
+DALi G	源码	能导入	5 个 SRPM	Git 提交存在。A、Entry 和 Release 用同一源提交与构建配置。原始源和 depfile 摘要复验通过。
+DALi G	编译和链接收据	能导入	每阶段 1753 个目标对象	复验 ET_REL、CMake depfile、实际 LLD 链接收据、Map 和闭包引用。
+DALi G	A	能导入	8 ELF，6 RPM	8 个 Build ID a–d 留存证明复验通过。三个同包例外重新验证。
+DALi G	Entry	能导入	8 ELF，6 RPM，1 recorder RPM	复验 Build ID 和真实 RPM 的目标 ELF 摘要。recorder 载荷摘要等于留存版本。
+DALi G	G Release	能导入	8 ELF，6 RPM	真实 RPM 目标载荷与留存摘要一致。仅当本轮生成字节、模式和命名证明一致时沿用，按本轮 manifest 重跑原生门禁。
+DALi G	R22 设备训练收据	不能导入	TRAIN 与插桩 HELD_OUT	stock 准入和恢复的 BOOT_RACE 缺 commands_sha256。原始 Entry 字节仅用于模拟重放。
+DALi G	真机闭环	需要在设备上重做	Entry、TRAIN、候选 Release HELD_OUT 与两次 stock 恢复	签发关联本轮 route、采集、构建和候选开机。旧 DV-1‴ 收据缺同轮绑定。
+GStreamer G	源码	能导入	1 个 SRPM	Git 提交存在。A、Entry 和 Release 用同一源提交与构建配置。原始源和 depfile 摘要复验通过。
+GStreamer G	编译和链接收据	能导入	每阶段 276 个目标对象	用现行 C++ 命名证明消费门禁和收据摘要复验目标。
+GStreamer G	A、Entry 和 G Release	能导入	每阶段 10 ELF，6 RPM	A/G 测量组各用 5 个运行时 RPM，10 个真实 ELF 的载荷摘要一致。
+GStreamer G	QEMU 采集	能导入	TRAIN 10 个库，HELD_OUT 5 个库	原采集引用摘要通过，标准重新生成两份名单与已签发版本一致。
+GStreamer G	M4′ 开机内测量	不能导入	历史统计	缺逐组安装、开机、试次和恢复的摘要链。
+GStreamer G	真机冒烟	需要在设备上重做	A、G 两组共 6 个试次	每组独立开机，1 冷 2 热，采集新收据和 stock 恢复。不生成统计。

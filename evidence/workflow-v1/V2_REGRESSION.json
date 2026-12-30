@@ -1,0 +1,136 @@
+{
+  "ffmpeg-entry": {
+    "semantic": {
+      "native.order": "c7848d249858f2fac44e5343ce9b1eb22b65a83b6ea3bb0b88e09604df510c34",
+      "release.order": "50fec6f05644460e21a8dcf5eb097a23123471f8da15d2c8f6393ccd99077dbf",
+      "identity.tsv": "554d5e569464673e47ce945f7390756e5a846b1f37c2b38905b9f036df5cd77c",
+      "coverage.json": "9edadba9bcab645435642d11c3e44558a263fdd343e82cac414ba9fc947464e9",
+      "identity-proofs.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "added_modules": [
+      "generic/deployment.py",
+      "generic/exclusion_policy.py",
+      "generic/native_link.py",
+      "generic/semantic_regression.py"
+    ],
+    "changed_modules": [
+      "generic/collected_profile.py",
+      "generic/core.py",
+      "generic/entry_profile.py",
+      "generic/gbs_package.py",
+      "generic/identity.py",
+      "generic/meson_tu.py",
+      "generic/multi_dso.py",
+      "generic/release_validator.py"
+    ]
+  },
+  "ffmpeg-temporal": {
+    "semantic": {
+      "native.order": "9b746f53ba745d0def5310aa2109e092a425175a1d6b8476ac9ea36499097d8c",
+      "release.order": "a097cf5516b47d45295994a17b0b31e7bbd65a25a5a1d6dc71e44823640e6776",
+      "identity.tsv": "4ce9161027982924818daf91f6abc679523b227e0570b2a423bd6a962f0a3439",
+      "coverage.json": "586a4edc54eec2d594a23bb09c704a2f9254e5b7624191c75199c2ecc30d42d6",
+      "identity-proofs.json": "8a12e24cef292f8ef35caa6b28f198891309fc36714efcda7be4c982afd877a9"
+    },
+    "added_modules": [
+      "generic/deployment.py",
+      "generic/exclusion_policy.py",
+      "generic/native_link.py",
+      "generic/semantic_regression.py"
+    ],
+    "changed_modules": [
+      "generic/collected_profile.py",
+      "generic/core.py",
+      "generic/entry_profile.py",
+      "generic/gbs_package.py",
+      "generic/identity.py",
+      "generic/meson_tu.py",
+      "generic/multi_dso.py",
+      "generic/release_validator.py"
+    ]
+  },
+  "eina-entry": {
+    "semantic": {
+      "native.order": "cefad337d962ccbcf8dbc667b09a99527845dd91d34533d707f6c3ce7930f549",
+      "release.order": "9dddb41fa6fc4d1f1dbe6178ed07237cd81dfd9ed9268fa13381189e839db82e",
+      "identity.tsv": "3b7d2db893e01e2983f976575382fdfb342f92c4df9d51a3769c728e91e75ac7",
+      "coverage.json": "eb6d2f92e5a990723515b77ef19d66005131d851135bcef74cf47d01d17f05af",
+      "identity-proofs.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "added_modules": [
+      "generic/deployment.py",
+      "generic/exclusion_policy.py",
+      "generic/native_link.py",
+      "generic/semantic_regression.py"
+    ],
+    "changed_modules": [
+      "generic/collected_profile.py",
+      "generic/core.py",
+      "generic/entry_profile.py",
+      "generic/gbs_package.py",
+      "generic/identity.py",
+      "generic/meson_tu.py",
+      "generic/multi_dso.py",
+      "generic/release_validator.py"
+    ]
+  },
+  "eina-temporal": {
+    "semantic": {
+      "native.order": "9b56634465b78e0f3a4a0cd4f197d815d2ba528d1e341cb3ffaada8f32338f79",
+      "release.order": "fe5965f014c332ddca56be6beabd192733b2ae80f1ee9c95a7a6bedf78856d94",
+      "identity.tsv": "2ec10ea6f73fe9b583b42c687cb56eabbc2f5b263c68e0c864353318133177a7",
+      "coverage.json": "7175bb7200dcc6ed7c7fbf845640ad68ad0654c05359a4e88da69f521eacbd10",
+      "identity-proofs.json": "d663477ffe0d3dedc0f3dd8d0d6c653d16888cce021ba698c7645de91cbd6453"
+    },
+    "added_modules": [
+      "generic/deployment.py",
+      "generic/exclusion_policy.py",
+      "generic/native_link.py",
+      "generic/semantic_regression.py"
+    ],
+    "changed_modules": [
+      "generic/collected_profile.py",
+      "generic/core.py",
+      "generic/entry_profile.py",
+      "generic/gbs_package.py",
+      "generic/identity.py",
+      "generic/meson_tu.py",
+      "generic/multi_dso.py",
+      "generic/release_validator.py"
+    ]
+  },
+  "phone-entry": {
+    "semantic": {
+      "native.order": "63a3166165a1e439d0ccb3dae4a4ba3f4586f8cce504785863683e7a446814be",
+      "release.order": "b9a3d7191f759c3be2579b8002346c9a81fe384f0b92733844f959fc23b96453",
+      "identity.tsv": "9d7243d7008572cf9b8e471eb1f9c95aec58774aa9003202eb8867668564aabc",
+      "coverage.json": "77ea3f751c4f261047f8ecd07eeb21fa0e5b008b3f042aa691604c33aef114ca",
+      "identity-proofs.json": "f29a349c0563e1865e51840a29496dc349172f15d3ced0b1c13f014d6205d678"
+    },
+    "added_modules": [
+      "generic/deployment.py",
+      "generic/exclusion_policy.py",
+      "generic/native_link.py",
+      "generic/semantic_regression.py"
+    ],
+    "changed_modules": [
+      "generic/collected_profile.py",
+      "generic/core.py",
+      "generic/entry_profile.py",
+      "generic/gbs_package.py",
+      "generic/identity.py",
+      "generic/meson_tu.py",
+      "generic/multi_dso.py",
+      "generic/release_validator.py"
+    ]
+  },
+  "phone-temporal": {
+    "status": "BLOCKED",
+    "rejected_categories": [
+      "AMBIGUOUS_EXACT_SYMBOL",
+      "NO_RELEASE_OUTLINE"
+    ],
+    "rejected_identities": 15,
+    "semantic_rejection_equal": true
+  }
+}

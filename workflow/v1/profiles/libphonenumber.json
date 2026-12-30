@@ -1,0 +1,85 @@
+{
+  "schema": "common-orderfile-package-v1",
+  "package": "libphonenumber",
+  "spec": "packaging/libphonenumber.spec",
+  "architecture": "armv7l",
+  "build_system": "cmake",
+  "targets": [
+    {
+      "soname": "libphonenumber.so.7",
+      "installed_variant": "ordinary",
+      "variants": [
+        {
+          "name": "ordinary",
+          "output": "*/libphonenumber.so.7.0"
+        }
+      ]
+    }
+  ],
+  "workloads": {
+    "TRAIN": {
+      "argv": [
+        "/of-tools/phone-oracle",
+        "parse-us"
+      ],
+      "inputs": [],
+      "oracle": "baseline-stdout",
+      "repetitions": 1,
+      "stdout_sha256": "baseline"
+    },
+    "HELD_OUT": {
+      "argv": [
+        "/of-tools/phone-oracle",
+        "held-out-ch"
+      ],
+      "inputs": [],
+      "oracle": "exit-and-stdout",
+      "repetitions": 1,
+      "stdout_sha256": "2d1bd09b972b84ecbedca62715924fed17d10caf4c71468eab1d749092a01fc7"
+    }
+  },
+  "collection": "qemu-user",
+  "policy": {
+    "exclude_and_record": false,
+    "non_inline_limit_percent": 2
+  },
+  "workload_setup": {
+    "inputs": [
+      {
+        "path": "workflow/v1/workloads/phone/phone_oracle.cc",
+        "sha256": "fe43197c85e475e60810f13761a0e0b77dfcf14aef34b2b296501e568541d65a"
+      },
+      {
+        "path": "workflow/v1/workloads/phone/throw_logger.cc",
+        "sha256": "58548335df01f200a0f0559eb17b2cbc7b78318ad15810cf80431f0535915f24"
+      },
+      {
+        "path": "workflow/v1/workloads/phone/throw_logger.h",
+        "sha256": "57d11af76d02ebc3400e19a02371413e1c14b5212c49b2f2b6586f6476619331"
+      }
+    ],
+    "commands": [
+      [
+        "c++",
+        "-shared",
+        "-fPIC",
+        "/of-source/throw_logger.cc",
+        "-Wl,-soname,libphone-fixture.so",
+        "-lphonenumber",
+        "-o",
+        "libphone-fixture.so"
+      ],
+      [
+        "c++",
+        "/of-source/phone_oracle.cc",
+        "-L.",
+        "-lphone-fixture",
+        "-lphonenumber",
+        "-lprotobuf",
+        "-o",
+        "phone-oracle"
+      ]
+    ],
+    "packages": []
+  }
+}

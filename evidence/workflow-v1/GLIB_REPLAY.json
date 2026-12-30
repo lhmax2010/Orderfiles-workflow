@@ -1,0 +1,194 @@
+{
+  "collection": "fresh QEMU captures from retained GLib Training ELFs",
+  "layouts": "retained R4 Baseline and Release ELFs",
+  "routes": {
+    "entry": {
+      "generation": {
+        "libgio-2.0.so.0": {
+          "selection": "ORDERED",
+          "linker_names": 279
+        },
+        "libglib-2.0.so.0": {
+          "selection": "ORDERED",
+          "linker_names": 351
+        },
+        "libgmodule-2.0.so.0": {
+          "selection": "BASELINE",
+          "linker_names": 0
+        },
+        "libgobject-2.0.so.0": {
+          "selection": "ORDERED",
+          "linker_names": 241
+        }
+      },
+      "pages": [
+        {
+          "baseline_pages": 61,
+          "known": 281,
+          "observed": 281,
+          "release_pages": 13,
+          "scene": "TRAIN",
+          "status": "MEASURED",
+          "target": "libgio-2.0.so.0"
+        },
+        {
+          "baseline_pages": 54,
+          "known": 353,
+          "observed": 353,
+          "release_pages": 15,
+          "scene": "TRAIN",
+          "status": "MEASURED",
+          "target": "libglib-2.0.so.0"
+        },
+        {
+          "baseline_pages": 1,
+          "known": 1,
+          "observed": 1,
+          "release_pages": 1,
+          "scene": "TRAIN",
+          "status": "MEASURED",
+          "target": "libgmodule-2.0.so.0"
+        },
+        {
+          "baseline_pages": 32,
+          "known": 243,
+          "observed": 243,
+          "release_pages": 16,
+          "scene": "TRAIN",
+          "status": "MEASURED",
+          "target": "libgobject-2.0.so.0"
+        },
+        {
+          "baseline_pages": 44,
+          "known": 169,
+          "observed": 169,
+          "release_pages": 19,
+          "scene": "HELD_OUT",
+          "status": "MEASURED",
+          "target": "libgio-2.0.so.0"
+        },
+        {
+          "baseline_pages": 43,
+          "known": 248,
+          "observed": 248,
+          "release_pages": 28,
+          "scene": "HELD_OUT",
+          "status": "MEASURED",
+          "target": "libglib-2.0.so.0"
+        },
+        {
+          "baseline_pages": 1,
+          "known": 1,
+          "observed": 1,
+          "release_pages": 1,
+          "scene": "HELD_OUT",
+          "status": "MEASURED",
+          "target": "libgmodule-2.0.so.0"
+        },
+        {
+          "baseline_pages": 30,
+          "known": 176,
+          "observed": 176,
+          "release_pages": 21,
+          "scene": "HELD_OUT",
+          "status": "MEASURED",
+          "target": "libgobject-2.0.so.0"
+        }
+      ]
+    },
+    "temporal": {
+      "generation": {
+        "libgio-2.0.so.0": {
+          "selection": "ORDERED",
+          "linker_names": 274
+        },
+        "libglib-2.0.so.0": {
+          "selection": "ORDERED",
+          "linker_names": 341
+        },
+        "libgmodule-2.0.so.0": {
+          "selection": "ORDERED",
+          "linker_names": 1
+        },
+        "libgobject-2.0.so.0": {
+          "selection": "BASELINE",
+          "linker_names": 0
+        }
+      },
+      "pages": [
+        {
+          "baseline_pages": 61,
+          "known": 276,
+          "observed": 278,
+          "release_pages": 13,
+          "scene": "TRAIN",
+          "status": "MEASURED",
+          "target": "libgio-2.0.so.0"
+        },
+        {
+          "baseline_pages": 54,
+          "known": 343,
+          "observed": 352,
+          "release_pages": 15,
+          "scene": "TRAIN",
+          "status": "MEASURED",
+          "target": "libglib-2.0.so.0"
+        },
+        {
+          "baseline_pages": 1,
+          "known": 1,
+          "observed": 1,
+          "release_pages": 1,
+          "scene": "TRAIN",
+          "status": "MEASURED",
+          "target": "libgmodule-2.0.so.0"
+        },
+        {
+          "baseline_pages": 32,
+          "known": 240,
+          "observed": 253,
+          "release_pages": 32,
+          "scene": "TRAIN",
+          "status": "MEASURED",
+          "target": "libgobject-2.0.so.0"
+        },
+        {
+          "baseline_pages": 44,
+          "known": 167,
+          "observed": 167,
+          "release_pages": 20,
+          "scene": "HELD_OUT",
+          "status": "MEASURED",
+          "target": "libgio-2.0.so.0"
+        },
+        {
+          "baseline_pages": 43,
+          "known": 240,
+          "observed": 249,
+          "release_pages": 29,
+          "scene": "HELD_OUT",
+          "status": "MEASURED",
+          "target": "libglib-2.0.so.0"
+        },
+        {
+          "baseline_pages": 1,
+          "known": 1,
+          "observed": 1,
+          "release_pages": 1,
+          "scene": "HELD_OUT",
+          "status": "MEASURED",
+          "target": "libgmodule-2.0.so.0"
+        },
+        {
+          "baseline_pages": 30,
+          "known": 172,
+          "observed": 180,
+          "release_pages": 30,
+          "scene": "HELD_OUT",
+          "status": "MEASURED",
+          "target": "libgobject-2.0.so.0"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,95 @@
+#!/usr/bin/env python3
+"""Use the product compiler and bind instrumentation to selected Baseline objects."""
+import os
+import shlex
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+from uuid import uuid4
+
+HERE = Path(__file__).resolve().parent
+sys.path[:0] = [str(HERE), str(HERE.parent / "generic")]
+from profile import match_target
+from native_link import take_option
+from provenance import descriptor, need, sha, write, read
+from source_clock import compiler_environment
+
+
+def run(args):
+    config_path = Path(os.environ.get("ORDERFILE_LINK_CONFIG", HERE.parent / "link.json"))
+    cfg = read(config_path)
+    alias = Path(sys.argv[0]).name
+    approved = cfg["compilers"][alias]
+    wrapper_bin = Path(sys.argv[0]).absolute().parent
+    original_path = os.pathsep.join(p for p in os.get_exec_path() if Path(p).resolve() != wrapper_bin)
+    original = shutil.which(alias, path=original_path)
+    need(original and sha(Path(original)) == approved["sha256"], "PRODUCT_COMPILER_IDENTITY_MISMATCH")
+    call = [original, *args]
+    env = compiler_environment(cfg.get("source_date_epoch"), os.environ)
+    mode = cfg["stage"]
+    out, _ = take_option(args, "-o")
+    if "-c" not in args:
+        implicit = not out and any(not arg.startswith("-") and Path(arg).suffix in
+                                   (".c", ".cc", ".cpp", ".cxx", ".C", ".s", ".S", ".o", ".a", ".so")
+                                   for arg in args)
+        if mode != "clock" and (out or implicit) and not {"-E", "-S", "-fsyntax-only", "-M", "-MM"}.intersection(args):
+            # Ask the original driver which executable this exact product link selects.
+            plan = subprocess.check_output([*call, "-###"], stderr=subprocess.STDOUT, text=True, env=env)
+            commands = [shlex.split(line) for line in plan.splitlines() if line.lstrip().startswith('"')]
+            planned = [row[0] for row in commands if "-o" in row and "-cc1" not in row]
+            if len(planned) != 1:
+                # GCC can delegate to collect2. Ask the original link for its version in a private output.
+                from tempfile import TemporaryDirectory
+                with TemporaryDirectory() as tmp:
+                    result = subprocess.run([*call, "-Wl,--version", "-o", str(Path(tmp) / "probe")],
+                                            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+                need("GNU ld" not in result.stdout and "GNU gold" not in result.stdout, "LINKER_NOT_LLD")
+                raise ValueError("PRODUCT_LINKER_UNPROVEN")
+            linker = Path(shutil.which(planned[0]) or planned[0])
+            version = subprocess.check_output([linker, "--version"], text=True)
+            need("LLD" in version, "LINKER_NOT_LLD")
+            need(sha(linker) == cfg["lld_sha256"], "PRODUCT_LINKER_IDENTITY_MISMATCH")
+            call.append("--ld-path=" + str(HERE / "ld-wrapper"))
+            env = {**(os.environ if env is None else env), "ORDERFILE_LINK_CONFIG": str(config_path)}
+            output = Path(out[0] if out else "a.out").resolve()
+            root = Path(cfg["build_root"])
+            selected = output.is_relative_to(root) and match_target(cfg["targets"], str(output.relative_to(root)))[2]
+            if selected and cfg["stage"] == "temporal":
+                call.extend(("-fprofile-generate", "-ftemporal-profile"))
+        return subprocess.call(call, env=env)
+    if len(out) != 1:
+        return subprocess.call(call, env=env)
+    obj = Path(out[0]).resolve()
+    selected = mode in ("entry", "temporal") and str(obj) in cfg["instrument_objects"]
+    if selected and mode == "entry":
+        call.append("-finstrument-function-entry-bare")
+    if selected and mode == "temporal":
+        call.extend(("-fprofile-generate", "-ftemporal-profile"))
+    evidence = Path(cfg["evidence"]) / "compile"
+    evidence.mkdir(parents=True, exist_ok=True)
+    capture = evidence / uuid4().hex
+    capture.mkdir()
+    deps, _ = take_option(args, "-MF")
+    if not deps and mode not in ("clock", "observe"):
+        call.extend(("-MD", "-MF", str(capture / "compile.d")))
+    clock = cfg.get("source_clock")
+    if clock and env is None:
+        source = (Path.cwd() / args[args.index("-c") + 1]).resolve()
+        root = Path(cfg["build_root"])
+        if source.is_relative_to(root) and source.relative_to(root).as_posix() == clock["source"]:
+            need(type(clock["epoch"]) is int and clock["epoch"] > 0, "invalid compilation epoch")
+            env = {**os.environ, "SOURCE_DATE_EPOCH": str(clock["epoch"])}
+    result = subprocess.run(call, env=env)
+    if result.returncode == 0:
+        if deps:
+            shutil.copyfile(deps[-1], capture / "compile.d")
+        write(capture / "record.json", {"cwd": os.getcwd(), "compiler": descriptor(Path(original)), "argv": call, "object": descriptor(obj),
+                                        "depfile": descriptor(capture / "compile.d") if (capture / "compile.d").exists() else None,
+                                        "source_date_epoch": int(env["SOURCE_DATE_EPOCH"]) if env else None,
+                                        "instrumented": selected})
+    return result.returncode
+
+
+if __name__ == "__main__":
+    raise SystemExit(run(sys.argv[1:]))

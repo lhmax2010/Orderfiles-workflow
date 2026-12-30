@@ -1,0 +1,650 @@
+{
+  "base": "20261208.114415",
+  "baseline": {
+    "binary_rpms": 32,
+    "build_log_sha256": "6e6399d7cb52c816f5383814168b1ab37569a1317787f44a5f88716d0473cba5",
+    "gbs_attempts": 1,
+    "installed_subpackages": {
+      "gst-plugins-base": "gst-plugins-base-1.24.11-42.armv7l.rpm",
+      "gstreamer": "gstreamer-1.24.11-42.armv7l.rpm",
+      "gstreamer-utils": "gstreamer-utils-1.24.11-42.armv7l.rpm"
+    },
+    "oracle": {
+      "HELD_OUT": {
+        "runs": [
+          {
+            "bytes": 512,
+            "fresh_registry_file": true,
+            "processes": 1,
+            "providers": [
+              "libgstaudio-1.0.so.0",
+              "libgstaudioconvert.so",
+              "libgstaudiotestsrc.so",
+              "libgstreamer-1.0.so.0"
+            ]
+          }
+        ],
+        "sha256": "ff43e93761bb3b0ede8fc719acda4cc19866b58bd26fedcf461f628f11b2e857",
+        "status": "PASS"
+      },
+      "TRAIN": {
+        "runs": [
+          {
+            "bytes": 512,
+            "fresh_registry_file": true,
+            "processes": 1,
+            "providers": [
+              "libgstaudio-1.0.so.0",
+              "libgstaudioconvert.so",
+              "libgstaudiotestsrc.so",
+              "libgstreamer-1.0.so.0"
+            ]
+          }
+        ],
+        "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "status": "PASS"
+      }
+    },
+    "resources": [
+      {
+        "interval_seconds": 300,
+        "lock_wait_seconds": 8.496901136822999e-05,
+        "sample_wait_seconds": 300.00062850501854,
+        "samples": [
+          {
+            "available_gib": 127.90958023071289,
+            "consecutive": 1,
+            "elapsed_seconds": 0.00017896099598146975,
+            "io_full_avg60": 0.42,
+            "memory_kib": 14159904
+          },
+          {
+            "available_gib": 127.74512481689453,
+            "consecutive": 2,
+            "elapsed_seconds": 300.00062850501854,
+            "io_full_avg60": 0.93,
+            "memory_kib": 15240156
+          }
+        ],
+        "stage": "preflight",
+        "status": "PASS",
+        "total_wait_seconds": 300.0007134740299
+      },
+      {
+        "gbs_launched": false,
+        "interval_seconds": 300,
+        "lock_wait_seconds": 5.991599755361676e-05,
+        "sample_wait_seconds": 300.0006727500004,
+        "samples": [
+          {
+            "available_gib": 127.74505615234375,
+            "consecutive": 1,
+            "elapsed_seconds": 0.0001651860075071454,
+            "io_full_avg60": 0.93,
+            "memory_kib": 15216548
+          },
+          {
+            "available_gib": 127.74449157714844,
+            "consecutive": 2,
+            "elapsed_seconds": 300.0006727500004,
+            "io_full_avg60": 1.36,
+            "memory_kib": 14940584
+          }
+        ],
+        "stage": "baseline",
+        "status": "PASS",
+        "total_wait_seconds": 300.00073266599793
+      },
+      {
+        "gbs_launched": true,
+        "interval_seconds": 300,
+        "lock_wait_seconds": 8.4037019405514e-05,
+        "sample_wait_seconds": 300.00081795000006,
+        "samples": [
+          {
+            "available_gib": 127.74386596679688,
+            "consecutive": 1,
+            "elapsed_seconds": 0.00015536596765741706,
+            "io_full_avg60": 7.45,
+            "memory_kib": 14897888
+          },
+          {
+            "available_gib": 127.74020767211914,
+            "consecutive": 2,
+            "elapsed_seconds": 300.00081795000006,
+            "io_full_avg60": 0.57,
+            "memory_kib": 15274276
+          }
+        ],
+        "stage": "baseline",
+        "status": "PASS",
+        "total_wait_seconds": 300.00090198701946
+      }
+    ],
+    "status": "PASS",
+    "targets": 4
+  },
+  "collection_receipt": "GSTREAMER_COLLECT.json",
+  "device": "NOT_MEASURED",
+  "equivalence": [
+    {
+      "rpm_differences": {
+        "gst-plugins-base": "RPM_PAYLOAD_CHANGED",
+        "gstreamer": "RPM_PAYLOAD_CHANGED",
+        "gstreamer-utils": "RPM_PAYLOAD_CHANGED"
+      },
+      "targets": {
+        "libgstaudio-1.0.so.0.2411.0": {
+          "identical": false,
+          "observation_sha256": "9fea6f9e8d14056c55035662c42f603fc3d25de226ec7c9b645809ad2c35a2d5",
+          "ordinary_sha256": "58cbfcc657d8b464e31e7823d52319cdfe2b638a167481adcc737122a0340c1f",
+          "sections": [
+            ".GCC.command.line"
+          ]
+        },
+        "libgstaudioconvert.so": {
+          "identical": false,
+          "observation_sha256": "b93afba3d6ca2131da2d4f2f78eb976555d4680bef6d9699ffa89e4b6ed0afe7",
+          "ordinary_sha256": "0db1aa20aeb4e38c016b2b2e5d1f956d3f9a73377eb8ab3fec605c74e6c1d3fa",
+          "sections": [
+            ".GCC.command.line"
+          ]
+        },
+        "libgstaudiotestsrc.so": {
+          "identical": false,
+          "observation_sha256": "ac549fdeac939e0d3159f1e457d4054567cfa41930faad201df41ee947040de3",
+          "ordinary_sha256": "6203b23ee44a3395a9092892ec80107df73d8e81e539da064de71a9ff3d36e0e",
+          "sections": [
+            ".GCC.command.line"
+          ]
+        },
+        "libgstreamer-1.0.so.0.2411.0": {
+          "identical": false,
+          "observation_sha256": "07074d6d12de72c417b56e114a41082df57045760b141a78c72e5ab110265bd9",
+          "ordinary_sha256": "cfa1e0ee37c256614b41909348fd9c3f84228c830586f0d83826055f310f0038",
+          "sections": [
+            ".GCC.command.line"
+          ]
+        }
+      }
+    },
+    {
+      "rpm_differences": {
+        "gst-plugins-base": "TIMESTAMP",
+        "gstreamer": "TIMESTAMP",
+        "gstreamer-utils": "TIMESTAMP"
+      },
+      "targets": {
+        "libgstaudio-1.0.so.0.2411.0": {
+          "identical": true,
+          "observation_sha256": "58cbfcc657d8b464e31e7823d52319cdfe2b638a167481adcc737122a0340c1f",
+          "ordinary_sha256": "58cbfcc657d8b464e31e7823d52319cdfe2b638a167481adcc737122a0340c1f",
+          "sections": []
+        },
+        "libgstaudioconvert.so": {
+          "identical": true,
+          "observation_sha256": "0db1aa20aeb4e38c016b2b2e5d1f956d3f9a73377eb8ab3fec605c74e6c1d3fa",
+          "ordinary_sha256": "0db1aa20aeb4e38c016b2b2e5d1f956d3f9a73377eb8ab3fec605c74e6c1d3fa",
+          "sections": []
+        },
+        "libgstaudiotestsrc.so": {
+          "identical": true,
+          "observation_sha256": "6203b23ee44a3395a9092892ec80107df73d8e81e539da064de71a9ff3d36e0e",
+          "ordinary_sha256": "6203b23ee44a3395a9092892ec80107df73d8e81e539da064de71a9ff3d36e0e",
+          "sections": []
+        },
+        "libgstreamer-1.0.so.0.2411.0": {
+          "identical": true,
+          "observation_sha256": "cfa1e0ee37c256614b41909348fd9c3f84228c830586f0d83826055f310f0038",
+          "ordinary_sha256": "cfa1e0ee37c256614b41909348fd9c3f84228c830586f0d83826055f310f0038",
+          "sections": []
+        }
+      }
+    }
+  ],
+  "equivalence_reevaluation": {
+    "new_gbs_builds": 0,
+    "packages": {
+      "gst-plugins-base": {
+        "changed_mtime_fields": 50,
+        "deviation": "RPM_CPIO_MTIME_ONLY",
+        "observed_sha256": "92cb27c88b476bccadc5f21fd07b13eea12735d593fb39c298b2469464f87040",
+        "ordinary_sha256": "d13ebfdd5e7aa4ae89d209b221c63666e217b70ca724ef829fc53a7fff43851e"
+      },
+      "gstreamer": {
+        "changed_mtime_fields": 22,
+        "deviation": "RPM_CPIO_MTIME_ONLY",
+        "observed_sha256": "3439f280479fc1130657020262cc567f3b8b9fefe1a92a55c908fdf352802f83",
+        "ordinary_sha256": "e60fb5d1e6fc9b8225e436565abbb19f4e9ba4718e0ad7047b55995a3dbddf90"
+      },
+      "gstreamer-utils": {
+        "changed_mtime_fields": 5,
+        "deviation": "RPM_CPIO_MTIME_ONLY",
+        "observed_sha256": "9f021f81cdd3dd88c8159b5f6d51170e2676619b9840180fa63c448ec542218e",
+        "ordinary_sha256": "332f4fc117312b3c2bc4e804b3d64daf51c9401ee0300702d7e0b34def37a4d8"
+      }
+    },
+    "real_mutations_rejected": [
+      "NEWC_MODE",
+      "NEWC_FILESIZE",
+      "PAYLOAD_CONTENT",
+      "MTIME_OUTSIDE_BUILD_WINDOW",
+      "PRE_STRIP_ELF_CHANGED"
+    ],
+    "status": "PASS",
+    "target_elf_matches": 4,
+    "window_source": "GBS_LOG_UTC",
+    "windows_unix": {
+      "observation": [
+        1796968565,
+        1796968942
+      ],
+      "ordinary": [
+        1796967460,
+        1796968125
+      ]
+    }
+  },
+  "final_cpio": {
+    "gst-plugins-base": {
+      "changed_mtime_fields": 50,
+      "observed_sha256": "92cb27c88b476bccadc5f21fd07b13eea12735d593fb39c298b2469464f87040",
+      "ordinary_sha256": "d13ebfdd5e7aa4ae89d209b221c63666e217b70ca724ef829fc53a7fff43851e"
+    },
+    "gstreamer": {
+      "changed_mtime_fields": 22,
+      "observed_sha256": "3439f280479fc1130657020262cc567f3b8b9fefe1a92a55c908fdf352802f83",
+      "ordinary_sha256": "e60fb5d1e6fc9b8225e436565abbb19f4e9ba4718e0ad7047b55995a3dbddf90"
+    },
+    "gstreamer-utils": {
+      "changed_mtime_fields": 5,
+      "observed_sha256": "9f021f81cdd3dd88c8159b5f6d51170e2676619b9840180fa63c448ec542218e",
+      "ordinary_sha256": "332f4fc117312b3c2bc4e804b3d64daf51c9401ee0300702d7e0b34def37a4d8"
+    }
+  },
+  "fork_environment": {
+    "GST_REGISTRY_FORK": "no"
+  },
+  "freeze": {
+    "buildconf_sha256": "4f9f17e1e3aa7d97b4018c7925491502882c3c1b767735e7b8bb3df1b9d4d489",
+    "frozen_repomd_sha256": "f6492289f318407d72b05eeaaa8727d2ac83f7ac1ea4d2bf96bb73f5897fe7a8",
+    "ordinary_rpms": 409,
+    "supplemental_rpms": 1
+  },
+  "gbs": [
+    {
+      "attempt": 1,
+      "gbs": "NO-GO",
+      "log_sha256": "03ead377711fcfb7d0602deccfe0353dc4b6839917549a4435e4a47c2e94552e",
+      "repair_sha256": null,
+      "resource_admission": {
+        "available_gib": 156.53092575073242,
+        "io_full_avg60": 1.09,
+        "memory_kib": 15892952
+      },
+      "rpm_count": 0,
+      "stage": "ordinary"
+    },
+    {
+      "attempt": 2,
+      "gbs": "PASS",
+      "log_sha256": "92e4ab0dae452eecd731341cf4432b4a847ca37a933f94c7641d25ea8d78289c",
+      "repair_sha256": "d1944dbb482489ac5597df2b58281412c40e9c71da84490d4a6367103b5122bc",
+      "resource_admission": {
+        "available_gib": 152.8016471862793,
+        "io_full_avg60": 3.19,
+        "memory_kib": 17425836
+      },
+      "rpm_count": 32,
+      "stage": "ordinary"
+    },
+    {
+      "attempt": 1,
+      "gbs": "PASS",
+      "log_sha256": "0799b94a998055e3f9879052b0b97215a76e0b8aec2411ef17c715fc5515f080",
+      "repair_sha256": "d1944dbb482489ac5597df2b58281412c40e9c71da84490d4a6367103b5122bc",
+      "resource_admission": {
+        "available_gib": 149.2805519104004,
+        "io_full_avg60": 4.1,
+        "memory_kib": 17529224
+      },
+      "rpm_count": 32,
+      "stage": "observation"
+    },
+    {
+      "attempt": 2,
+      "gbs": "PASS",
+      "log_sha256": "58ae9cd3e3a22b96829b1e0a4cb304706573017ed07800098fa871d5973367d4",
+      "repair_sha256": "29fe02dc98d6d7b4b583aabd262c73c510d336a9a9569ab9ae7e91bc15b834b3",
+      "resource_admission": {
+        "available_gib": 146.77339935302734,
+        "io_full_avg60": 0.4,
+        "memory_kib": 17178588
+      },
+      "rpm_count": 32,
+      "stage": "observation"
+    }
+  ],
+  "generation_receipt": "GSTREAMER_GENERATE.json",
+  "installation": {
+    "closure_rpms": 104,
+    "external_scripts": 83,
+    "first_transaction": {
+      "guest_rpm_exit": 0,
+      "scripts_exited_zero": 83,
+      "status": "CLEANUP_FAILED",
+      "transaction_log_sha256": "99e22fa5e0f9b2658d1cb234971a498cb8dfd71ee03ca1bb0ff3c6488669aee6"
+    },
+    "guest_rpm_exit": 0,
+    "installed_root_accepted": true,
+    "private_helper_mounts_removed": true,
+    "rpm_transactions_this_run": 2,
+    "script_error_detected": false,
+    "script_exit_evidence_complete": true,
+    "script_exit_histogram": {
+      "0": 83
+    },
+    "status": "PASS",
+    "subordinate_ids_mapped": true,
+    "target_payload_matches": 4,
+    "transaction_log_sha256": "8505281d1eb5b925aa9e15841bbd4505a47fde4da52b831bf5b6c43378512f68",
+    "usr_bin_mode_after_cleanup": "0555",
+    "verified_group_members": {
+      "buxton2": 3,
+      "capi-system-info": 2,
+      "dlog": 2,
+      "dlog-logger": 1,
+      "filesystem": 1,
+      "libcynara-client": 1,
+      "libcynara-commons": 1,
+      "ttrace": 2,
+      "util-linux": 2,
+      "vconf-compat": 1
+    }
+  },
+  "observed_toolchain": {
+    "architecture": "armv7l",
+    "compile_commands": 1375,
+    "compiler": "22.1.8",
+    "compiler_family": "clang",
+    "compiler_sha256": "c70200c0300fc5178f5ba7d15bbee37d38006e103b78d797831e3cd3d005e0bf",
+    "entry_bare": true,
+    "icf": false,
+    "linker": "22.1.8",
+    "linker_family": "LLD",
+    "linker_sha256": "f31dd87b1262de96c418cb6cbfb1459279312d59afd79c25af454224044b4342"
+  },
+  "ordinary_checkpoint_reused": 1,
+  "ordinary_toolchain": {
+    "compile_commands": 1304,
+    "compilers": {
+      "armv7l-tizen-linux-gnueabi-clang": "c70200c0300fc5178f5ba7d15bbee37d38006e103b78d797831e3cd3d005e0bf",
+      "armv7l-tizen-linux-gnueabi-clang++": "c70200c0300fc5178f5ba7d15bbee37d38006e103b78d797831e3cd3d005e0bf"
+    },
+    "lto": false
+  },
+  "performance": "NOT_MEASURED",
+  "preflight": {
+    "bound_variants": 4,
+    "real_negative_cases_per_library": [
+      "OUTSIDE_BUILD_TREE",
+      "NOT_IN_LINK_ARGV",
+      "DIRECTORY_ABSENT"
+    ],
+    "routes": [
+      "entry",
+      "temporal"
+    ],
+    "runpath_proofs": {
+      "libgstaudio-1.0.so.0": {
+        "address": 341544,
+        "extra_dt_null": 1,
+        "removed": [
+          {
+            "components": [
+              {
+                "component": "$ORIGIN/../tag",
+                "meson_directory": "subprojects/gst-plugins-base/gst-libs/gst/tag"
+              },
+              {
+                "component": "$ORIGIN/../../../../gstreamer/libs/gst/base",
+                "meson_directory": "subprojects/gstreamer/libs/gst/base"
+              },
+              {
+                "component": "$ORIGIN/../../../../gstreamer/gst",
+                "meson_directory": "subprojects/gstreamer/gst"
+              }
+            ],
+            "string_offset": 18396,
+            "tag": "DT_RUNPATH",
+            "value": "$ORIGIN/../tag:$ORIGIN/../../../../gstreamer/libs/gst/base:$ORIGIN/../../../../gstreamer/gst"
+          }
+        ],
+        "size": 288
+      },
+      "libgstaudioconvert.so": {
+        "address": 26356,
+        "extra_dt_null": 1,
+        "removed": [
+          {
+            "components": [
+              {
+                "component": "$ORIGIN/../../gst-libs/gst/audio",
+                "meson_directory": "subprojects/gst-plugins-base/gst-libs/gst/audio"
+              },
+              {
+                "component": "$ORIGIN/../../gst-libs/gst/tag",
+                "meson_directory": "subprojects/gst-plugins-base/gst-libs/gst/tag"
+              },
+              {
+                "component": "$ORIGIN/../../../gstreamer/libs/gst/base",
+                "meson_directory": "subprojects/gstreamer/libs/gst/base"
+              },
+              {
+                "component": "$ORIGIN/../../../gstreamer/gst",
+                "meson_directory": "subprojects/gstreamer/gst"
+              }
+            ],
+            "string_offset": 2614,
+            "tag": "DT_RUNPATH",
+            "value": "$ORIGIN/../../gst-libs/gst/audio:$ORIGIN/../../gst-libs/gst/tag:$ORIGIN/../../../gstreamer/libs/gst/base:$ORIGIN/../../../gstreamer/gst"
+          }
+        ],
+        "size": 280
+      },
+      "libgstaudiotestsrc.so": {
+        "address": 39612,
+        "extra_dt_null": 1,
+        "removed": [
+          {
+            "components": [
+              {
+                "component": "$ORIGIN/../../gst-libs/gst/audio",
+                "meson_directory": "subprojects/gst-plugins-base/gst-libs/gst/audio"
+              },
+              {
+                "component": "$ORIGIN/../../gst-libs/gst/tag",
+                "meson_directory": "subprojects/gst-plugins-base/gst-libs/gst/tag"
+              },
+              {
+                "component": "$ORIGIN/../../../gstreamer/libs/gst/base",
+                "meson_directory": "subprojects/gstreamer/libs/gst/base"
+              },
+              {
+                "component": "$ORIGIN/../../../gstreamer/gst",
+                "meson_directory": "subprojects/gstreamer/gst"
+              }
+            ],
+            "string_offset": 2202,
+            "tag": "DT_RUNPATH",
+            "value": "$ORIGIN/../../gst-libs/gst/audio:$ORIGIN/../../gst-libs/gst/tag:$ORIGIN/../../../gstreamer/libs/gst/base:$ORIGIN/../../../gstreamer/gst"
+          }
+        ],
+        "size": 288
+      }
+    },
+    "status": "PASS"
+  },
+  "previous_installation": {
+    "binfmt_interpreter_present_in_partial_root": false,
+    "closure_rpms": 104,
+    "external_scripts": 80,
+    "guest_rpm_exit": 104,
+    "installed_root_accepted": false,
+    "launcher_exit": 104,
+    "partial_root_target_bytes_matched": 4,
+    "read_only_guest_true_direct_exit": 1,
+    "read_only_guest_true_with_qemu_exit": 0,
+    "rpm_transactions_this_run": 1,
+    "script_error_detected": true,
+    "script_exit_histogram": {
+      "127": 80
+    },
+    "status": "NO-GO",
+    "subordinate_ids_mapped": true,
+    "transaction_log_sha256": "b6675aea7dcc810c5957baaae6c90885878171917ab72f2748f73f0e806a738a",
+    "verified_filesystem_mail_group": true
+  },
+  "previous_preflight": {
+    "deployment_checks": {
+      "libgstaudio-1.0.so.0": {
+        "changed_bytes": [],
+        "changed_sections": [
+          ".dynamic"
+        ],
+        "identity": "removed DT_RUNPATH points outside the verified build directories",
+        "path": [
+          "0x0000001d (RUNPATH)                    Library runpath: [$ORIGIN/../tag:$ORIGIN/../../../../gstreamer/libs/gst/base:$ORIGIN/../../../../gstreamer/gst]"
+        ]
+      },
+      "libgstaudioconvert.so": {
+        "changed_bytes": [],
+        "changed_sections": [
+          ".dynamic"
+        ],
+        "identity": "removed DT_RUNPATH points outside the verified build directories",
+        "path": [
+          "0x0000001d (RUNPATH)                    Library runpath: [$ORIGIN/../../gst-libs/gst/audio:$ORIGIN/../../gst-libs/gst/tag:$ORIGIN/../../../gstreamer/libs/gst/base:$ORIGIN/../../../gstreamer/gst]"
+        ]
+      },
+      "libgstaudiotestsrc.so": {
+        "changed_bytes": [],
+        "changed_sections": [
+          ".dynamic"
+        ],
+        "identity": "removed DT_RUNPATH points outside the verified build directories",
+        "path": [
+          "0x0000001d (RUNPATH)                    Library runpath: [$ORIGIN/../../gst-libs/gst/audio:$ORIGIN/../../gst-libs/gst/tag:$ORIGIN/../../../gstreamer/libs/gst/base:$ORIGIN/../../../gstreamer/gst]"
+        ]
+      },
+      "libgstreamer-1.0.so.0": {
+        "changed_bytes": [],
+        "changed_sections": [],
+        "identity": "PASS",
+        "path": []
+      }
+    },
+    "reasons": {
+      "resources": "resource admission failed: {'available_gib': 131.9156494140625, 'memory_kib': 15432848, 'io_full_avg60': 87.41}",
+      "variants": "cannot bind installed variant for libgstaudio-1.0.so.0"
+    },
+    "receipt_sha256": "b30d80ae2a25dc2564ab4043cb9328a16eb2e4e4f3fbc188b237dc1a837c8681",
+    "resource_snapshot": {
+      "available_gib": 131.9156494140625,
+      "io_full_avg60": 87.41,
+      "memory_kib": 15432848
+    },
+    "routes": [
+      "entry",
+      "temporal"
+    ],
+    "status": "NO-GO"
+  },
+  "reason": "CORE_RELEASE_ET_REL_CLOSURE_UNBOUND",
+  "release_rpms": {
+    "entry": [],
+    "temporal": []
+  },
+  "repositories": {
+    "base": {
+      "repomd_sha256": "d1bae3707aae10534673004d9de61470d6ff4ecdafe5ba196930a593d31bcaf6",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261208.114415/repos/standard/packages/"
+    },
+    "source": {
+      "repomd_sha256": "3fd9cee060c42c68cde250df5fab7e3126c8e42c05c14090f48a03fdefe628b3",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261209.132643/repos/standard/source/"
+    },
+    "unified": {
+      "repomd_sha256": "dace501232e7bec8164deec06d892d72c06442246adbcb5ea39796e7e7d0ba1e",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261209.132643/repos/standard/packages/"
+    }
+  },
+  "results": {
+    "HELD_OUT": {
+      "baseline_4k_pages": "NOT_MEASURED",
+      "entry_4k_pages": "NOT_MEASURED",
+      "exclusions": "NOT_MEASURED",
+      "fallback": "NOT_MEASURED",
+      "placement": "NOT_MEASURED",
+      "temporal_4k_pages": "NOT_MEASURED"
+    },
+    "TRAIN": {
+      "baseline_4k_pages": "NOT_MEASURED",
+      "entry_4k_pages": "NOT_MEASURED",
+      "exclusions": "NOT_MEASURED",
+      "fallback": "NOT_MEASURED",
+      "placement": "NOT_MEASURED",
+      "temporal_4k_pages": "NOT_MEASURED"
+    }
+  },
+  "snapshot": "20261209.132643",
+  "source": {
+    "bytes": 44695963,
+    "sha256": "fe29431ab20a5643dbc5c0ce7cf427f92b7bd04f32ee5b792e15ae30e8118a19",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261209.132643/repos/standard/source/gstreamer-1.24.11-42.src.rpm"
+  },
+  "source_members": [
+    {
+      "path": "packaging/0002-rtph265depay-Add-wait-for-keyframe-property.patch",
+      "sha256": "f5b45b7eef15c2184e1a993ee515c1a4e47f1f5a111ef78ac58b9dbffc08226e"
+    },
+    {
+      "path": "packaging/0003-rtph265depay-Add-request-keyframe-property.patch",
+      "sha256": "afdd979976e5e2598ad1f374d25f32d30abfac6660841623fb291f8ec1411e8a"
+    },
+    {
+      "path": "packaging/c1a9e25-to-cda54ff.diff.gz",
+      "sha256": "f885b161992129bc7bf930a766517529cc54cf7b7bedd29019bba40b12efec57"
+    },
+    {
+      "path": "packaging/gstreamer-1.24.11.tar.gz",
+      "sha256": "a7b9bf0904d3ae103291fc586679f55bd78dd96a1e871d8a58acfae7c71c7105"
+    },
+    {
+      "path": "packaging/gstreamer.manifest",
+      "sha256": "fb0fb6cb1bb1797b22de7824aacb4e577b0dfd7da460dfe4875d1bd61e3f688d"
+    },
+    {
+      "path": "packaging/gstreamer.spec",
+      "sha256": "d6aae50e9942b67454c87b0700d5d6b1296e5cf8c05e163030ff9403a19d2cf3"
+    }
+  ],
+  "status": "GENERATE_PASS_WITH_BASELINE_FALLBACK",
+  "training_receipt": "GSTREAMER_TRAIN.json",
+  "workload": {
+    "HELD_OUT": {
+      "fresh_private_registry_host_verified": true,
+      "host_processes": 1,
+      "host_providers": 4,
+      "stdout_bytes": 512,
+      "stdout_sha256": "ff43e93761bb3b0ede8fc719acda4cc19866b58bd26fedcf461f628f11b2e857"
+    },
+    "TRAIN": {
+      "fresh_private_registry_host_verified": true,
+      "host_processes": 1,
+      "host_providers": 4,
+      "stdout_bytes": 512,
+      "stdout_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+    }
+  }
+}

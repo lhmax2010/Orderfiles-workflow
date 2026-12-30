@@ -1,0 +1,245 @@
+{
+  "dali3-adaptor/plan": {
+    "baseline": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/baseline.json",
+      "sha256": "27439acc7c96cdfa50c93f85c6805d5e286e83dda18e6e9dfb12f3fcadba594e"
+    },
+    "generated": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/generated.json",
+      "sha256": "60e157e27914c42e9d4faa6401ac9b50d49cbe5047c4e8eaf8de7d78ec987604"
+    },
+    "profile": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/profile.json",
+      "sha256": "ff4d3a58101621318aa3c65471a3b72658326509feada08f9ec66c429e09084b"
+    },
+    "release": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/release.json",
+      "sha256": "ad90fa7aebcd5936cca2ac525fcad0aff0a0da0f2151038b68ae0acbfbd0e29c"
+    },
+    "report": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-adaptor/report.json",
+      "sha256": "c40885d00f1dbf9f7a7b5ba65a62d2de5dbf7386cf9168a3b89e63b941a9240e"
+    },
+    "site": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-adaptor/site.json",
+      "sha256": "fd19424bb8689432782bec7f8e8de9305a3620001c0f5af436336c2d868f465d"
+    },
+    "validation": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-adaptor/validation.json",
+      "sha256": "3121888803556526152be3226ad66290afcf5d2373592400082dd2acb67065fe"
+    }
+  },
+  "dali3-adaptor/receipt": {
+    "release": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-adaptor/release.json",
+      "sha256": "ad90fa7aebcd5936cca2ac525fcad0aff0a0da0f2151038b68ae0acbfbd0e29c"
+    },
+    "report": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-adaptor/report.json",
+      "sha256": "c40885d00f1dbf9f7a7b5ba65a62d2de5dbf7386cf9168a3b89e63b941a9240e"
+    },
+    "sha256": {
+      "libdali3-adaptor-application-normal.so.order": "688f5ed1fe7d00e3b34a12dbae6ecac80d9a3a59c23d41c07c2a9ed710091569",
+      "libdali3-adaptor-gles.so.order": "be5a56177873027a684306bfccf002529e0c5cf4423b041af0163f7ec52c8cd3",
+      "libdali3-adaptor.so.3.order": "8e5a920f991dc361b1fbf1433771f608bf6e0b8a325f3b77bf0adc7d74c55ad9"
+    },
+    "status": "PASS",
+    "validation": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-adaptor/validation.json",
+      "sha256": "3121888803556526152be3226ad66290afcf5d2373592400082dd2acb67065fe"
+    }
+  },
+  "dali3-csharp-binder/plan": {
+    "baseline": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/baseline.json",
+      "sha256": "00295420afa770f7c3fa7409d76cd1762ec87eef517daf3c4a7b73830c5308bb"
+    },
+    "generated": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/generated.json",
+      "sha256": "722b4d9104c32b6e1f7317327c5d7f1f878afe752e0f470894feacbe7580659d"
+    },
+    "profile": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/profile.json",
+      "sha256": "d70901fc27e0c4c46217de2fa0f6c4bbc963d4a3895696b42dbad23234a4c8c0"
+    },
+    "release": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/release.json",
+      "sha256": "0639ccaeaaf5d03fd35dd134b275fb50b24be539c88162c6a0e3dd9c1beef3bc"
+    },
+    "report": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-csharp-binder/report.json",
+      "sha256": "7c8796c24bd16588da39715f2c78f19307e9523d824fb0df00200170c51d656d"
+    },
+    "site": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-csharp-binder/site.json",
+      "sha256": "49831475963467730e9cc42f87c68830369268eb1b2b82c694aa1f7c59ec0af0"
+    },
+    "validation": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-csharp-binder/validation.json",
+      "sha256": "8474e81623a31c92ea9f30bdc0c3c0152f668dc415ce88b51b60df5cebb796aa"
+    }
+  },
+  "dali3-csharp-binder/receipt": {
+    "release": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-csharp-binder/release.json",
+      "sha256": "0639ccaeaaf5d03fd35dd134b275fb50b24be539c88162c6a0e3dd9c1beef3bc"
+    },
+    "report": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-csharp-binder/report.json",
+      "sha256": "7c8796c24bd16588da39715f2c78f19307e9523d824fb0df00200170c51d656d"
+    },
+    "sha256": {
+      "libdali3-csharp-binder.so.3.order": "711d49ba8ad72950cd460a81e20e5a9b65a6570cb614383270c89624cfb479eb"
+    },
+    "status": "PASS",
+    "validation": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-csharp-binder/validation.json",
+      "sha256": "8474e81623a31c92ea9f30bdc0c3c0152f668dc415ce88b51b60df5cebb796aa"
+    }
+  },
+  "dali3-toolkit/plan": {
+    "baseline": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/baseline.json",
+      "sha256": "2194dd771d1f15cd13863d8d905e13fb54f0962d96312e3d9aa8fbf67e755ef9"
+    },
+    "generated": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/generated.json",
+      "sha256": "52946ebb5a614530420fb614948efa2b061726a379b360e586d2c0c2193000ff"
+    },
+    "profile": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/profile.json",
+      "sha256": "5817cf096706b130824e9c7c45cc71f3e1caceaa9d22f117584f78dde4efb5ca"
+    },
+    "release": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/release.json",
+      "sha256": "57c61efe7daf6260397a8a6fb318cd9cc0a6277da065f856b224b36a1fb2b045"
+    },
+    "report": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-toolkit/report.json",
+      "sha256": "d83776ec55e5156e417a012f6a21d7b3a761e4f5771a9604ff464124f38b30d1"
+    },
+    "site": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-toolkit/site.json",
+      "sha256": "c5feed68c985ee33d983bed0f05741573f73813a67cdbf9f3311050aeafd7d34"
+    },
+    "validation": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-toolkit/validation.json",
+      "sha256": "cfd2866154938ac6d9f4915a94f71446cd1ee32c20048896302a1d8f949762ac"
+    }
+  },
+  "dali3-toolkit/receipt": {
+    "release": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-toolkit/release.json",
+      "sha256": "57c61efe7daf6260397a8a6fb318cd9cc0a6277da065f856b224b36a1fb2b045"
+    },
+    "report": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-toolkit/report.json",
+      "sha256": "d83776ec55e5156e417a012f6a21d7b3a761e4f5771a9604ff464124f38b30d1"
+    },
+    "sha256": {
+      "libdali3-toolkit.so.3.order": "c75adc0bbaf59186014ff74158b0298190a775c6f0bb10da762dd42051475bfe"
+    },
+    "status": "PASS",
+    "validation": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-toolkit/validation.json",
+      "sha256": "cfd2866154938ac6d9f4915a94f71446cd1ee32c20048896302a1d8f949762ac"
+    }
+  },
+  "dali3-ui-foundation/plan": {
+    "baseline": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/baseline.json",
+      "sha256": "a7b180692ef201fc52f293c7be15b00d0c1750931c3e5266b77f9296121fb26f"
+    },
+    "generated": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/generated.json",
+      "sha256": "62b4d302f2d1179c351223909476db64925a7b5f54d2e702e7b370612025d733"
+    },
+    "profile": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/profile.json",
+      "sha256": "c10daf7545b3872b228c041ee78e944f2197199adce01e41bc48689b2c7b8853"
+    },
+    "release": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/release.json",
+      "sha256": "2ebcde116b17f76c5f5a766495e15d9c92bd04bc695bc0e1edcb5cac07ec87ca"
+    },
+    "report": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-ui-foundation/report.json",
+      "sha256": "578af55fecad9ca8a2356855649e78ddc9b94a12f062d36f7a935655b672384d"
+    },
+    "site": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-ui-foundation/site.json",
+      "sha256": "1e633146b62800ff29c0a252bd0dd5c549a31bda00ab5901f5c726de7c858c43"
+    },
+    "validation": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-ui-foundation/validation.json",
+      "sha256": "bce3608d3562c08a105a8d10595ebdbddc6882be32d4034ff7cde04cde6c8b55"
+    }
+  },
+  "dali3-ui-foundation/receipt": {
+    "release": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3-ui-foundation/release.json",
+      "sha256": "2ebcde116b17f76c5f5a766495e15d9c92bd04bc695bc0e1edcb5cac07ec87ca"
+    },
+    "report": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-ui-foundation/report.json",
+      "sha256": "578af55fecad9ca8a2356855649e78ddc9b94a12f062d36f7a935655b672384d"
+    },
+    "sha256": {
+      "libdali3-ui-components.so.3.order": "8037c037df54831efb1827b5fa0e09327790d3e9b78ca38c8d15a0bfc6e8f43e",
+      "libdali3-ui-foundation.so.3.order": "52eeed316fae53cc970a9eea0b89b7c2fde4097903aa56bfe7f700f8d9f925c7"
+    },
+    "status": "PASS",
+    "validation": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3-ui-foundation/validation.json",
+      "sha256": "bce3608d3562c08a105a8d10595ebdbddc6882be32d4034ff7cde04cde6c8b55"
+    }
+  },
+  "dali3/plan": {
+    "baseline": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/baseline.json",
+      "sha256": "a7554f6beb31cf8dc3230aa675ea5d84351b3b747d372864ed5d10655a2a7ea9"
+    },
+    "generated": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/generated.json",
+      "sha256": "20e570e663eaf64d5aa84255bcd74a82d807437a3c41ebe7ddb0d2881312da58"
+    },
+    "profile": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/profile.json",
+      "sha256": "ac07e2269b4faa282a936dfa7a1cf8e31dc59a433f2e852b6f2c8dfcbea7b80e"
+    },
+    "release": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/release.json",
+      "sha256": "8664440c8901cd57a8af8d52630970b28dfc7d35413c22943129632e70c2ad46"
+    },
+    "report": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3/report.json",
+      "sha256": "bb894f207307d8da972ea347dc9adb02f78cb7f23e8587ed41a682180ba384da"
+    },
+    "site": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3/site.json",
+      "sha256": "c48f54448e25992cccde71668a8a3eaa00028e75ed13f307395e2cf6c1e59463"
+    },
+    "validation": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3/validation.json",
+      "sha256": "83e93e7092039c18def2479efc253e4b3908dc3d7edd93efecb35e8ed01e47e9"
+    }
+  },
+  "dali3/receipt": {
+    "release": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/native-preflight/dali3/release.json",
+      "sha256": "8664440c8901cd57a8af8d52630970b28dfc7d35413c22943129632e70c2ad46"
+    },
+    "report": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3/report.json",
+      "sha256": "bb894f207307d8da972ea347dc9adb02f78cb7f23e8587ed41a682180ba384da"
+    },
+    "sha256": {
+      "libdali3-core.so.3.order": "7460b7f0878c30408a993ebd73aae0228a81d56a188985cc6234eee4a15eab1b"
+    },
+    "status": "PASS",
+    "validation": {
+      "path": "<PRIVATE_ROOT>/.orderfile-fx3.WpVBBv/finish-final/dali3/validation.json",
+      "sha256": "83e93e7092039c18def2479efc253e4b3908dc3d7edd93efecb35e8ed01e47e9"
+    }
+  }
+}

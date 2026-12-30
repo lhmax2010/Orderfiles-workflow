@@ -1,0 +1,84 @@
+{
+  "schema": "common-orderfile-package-v1",
+  "package": "dali3-adaptor",
+  "spec": "packaging/dali-adaptor.spec",
+  "architecture": "armv7l",
+  "build_system": "cmake",
+  "targets": [
+    {
+      "soname": "libdali3-adaptor.so.3",
+      "installed_variant": "product",
+      "install_path": "usr/lib/libdali3-adaptor.so.3",
+      "variants": [
+        {
+          "name": "product",
+          "output": "*/build/tizen/libdali3-adaptor.so.3.0.0"
+        }
+      ]
+    },
+    {
+      "soname": "libdali3-adaptor-gles.so",
+      "installed_variant": "product",
+      "install_path": "usr/lib/libdali3-adaptor-gles.so",
+      "variants": [
+        {
+          "name": "product",
+          "output": "*/build/tizen/libdali3-adaptor-gles.so"
+        }
+      ]
+    },
+    {
+      "soname": "libdali3-adaptor-application-normal.so",
+      "installed_variant": "product",
+      "install_path": "usr/lib/libdali3-adaptor-application-normal.so",
+      "variants": [
+        {
+          "name": "product",
+          "output": "*/build/tizen/application-normal-model/libdali3-adaptor-application-normal.so"
+        }
+      ]
+    }
+  ],
+  "collection": "device-sdb",
+  "workloads": {
+    "TRAIN": {
+      "argv": [
+        "/usr/bin/app_launcher",
+        "-s",
+        "org.tizen.ise-default-dali-setting",
+        "org.tizen.NUIGadgetViewer"
+      ],
+      "inputs": [],
+      "oracle": "baseline-stdout",
+      "repetitions": 2,
+      "stdout_sha256": "baseline"
+    },
+    "HELD_OUT": {
+      "argv": [
+        "/usr/bin/app_launcher",
+        "-s",
+        "org.tizen.NUIGadgetViewer",
+        "org.tizen.ise-default-dali-setting"
+      ],
+      "inputs": [],
+      "oracle": "baseline-stdout",
+      "repetitions": 1,
+      "stdout_sha256": "baseline"
+    }
+  },
+  "policy": {
+    "exclude_and_record": true,
+    "non_inline_limit_percent": 2
+  },
+  "source_rpm_sha256": "d0cf29f74799d7880e42b016ffce813723c154042723460c8cc25bc94439ec98",
+  "source_members": [
+    {
+      "path": "packaging/dali-adaptor.spec",
+      "sha256": "0e90dc833e28318f9fb65e142c4df23208d894c7bd7c0e87816f57a6821a30c3"
+    },
+    {
+      "path": "packaging/dali3-adaptor-3.0.0.tar.gz",
+      "sha256": "e86e150d20c69bdf0a261ef66b8c9eda7f6028189cfca269c90deceb1ce0dec1"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "schema": "common-orderfile-package-v1",
+  "package": "glib2",
+  "spec": "packaging/glib2.spec",
+  "architecture": "armv7l",
+  "build_system": "meson",
+  "targets": [
+    {
+      "soname": "libglib-2.0.so.0",
+      "installed_variant": "kdbus",
+      "variants": [
+        {
+          "name": "ordinary",
+          "output": "*/_build/glib/libglib-2.0.so.0.8000.5"
+        },
+        {
+          "name": "kdbus",
+          "output": "*/_build_kdbus/glib/libglib-2.0.so.0.8000.5"
+        },
+        {
+          "name": "symbolic",
+          "output": "*/_build_symbolic/glib/libglib-2.0.so.0.8000.5"
+        }
+      ]
+    },
+    {
+      "soname": "libgobject-2.0.so.0",
+      "installed_variant": "ordinary",
+      "variants": [
+        {
+          "name": "ordinary",
+          "output": "*/_build/gobject/libgobject-2.0.so.0.8000.5"
+        },
+        {
+          "name": "kdbus",
+          "output": "*/_build_kdbus/gobject/libgobject-2.0.so.0.8000.5"
+        },
+        {
+          "name": "symbolic",
+          "output": "*/_build_symbolic/gobject/libgobject-2.0.so.0.8000.5"
+        }
+      ]
+    },
+    {
+      "soname": "libgio-2.0.so.0",
+      "installed_variant": "kdbus",
+      "variants": [
+        {
+          "name": "ordinary",
+          "output": "*/_build/gio/libgio-2.0.so.0.8000.5"
+        },
+        {
+          "name": "kdbus",
+          "output": "*/_build_kdbus/gio/libgio-2.0.so.0.8000.5"
+        },
+        {
+          "name": "symbolic",
+          "output": "*/_build_symbolic/gio/libgio-2.0.so.0.8000.5"
+        }
+      ]
+    },
+    {
+      "soname": "libgmodule-2.0.so.0",
+      "installed_variant": "ordinary",
+      "variants": [
+        {
+          "name": "ordinary",
+          "output": "*/_build/gmodule/libgmodule-2.0.so.0.8000.5"
+        },
+        {
+          "name": "kdbus",
+          "output": "*/_build_kdbus/gmodule/libgmodule-2.0.so.0.8000.5"
+        },
+        {
+          "name": "symbolic",
+          "output": "*/_build_symbolic/gmodule/libgmodule-2.0.so.0.8000.5"
+        }
+      ]
+    }
+  ],
+  "workloads": {
+    "TRAIN": {
+      "argv": [
+        "/of-tools/glib-oracle",
+        "train",
+        "{assets}/workflow/v1/workloads/glib"
+      ],
+      "inputs": [
+        {
+          "path": "workflow/v1/workloads/glib/payload.txt",
+          "sha256": "b6a98d9ce9a2d9149288fa3df42d377c3e42737afdcdaf714e33c0a100b51060"
+        },
+        {
+          "path": "workflow/v1/workloads/glib/settings.ini",
+          "sha256": "95ea7acf0994021e1585c8df762ab2f4dff3d59c0c1ab6678521639b29dc9bfb"
+        }
+      ],
+      "oracle": "exit-and-stdout",
+      "repetitions": 1,
+      "stdout_sha256": "adc90d185c73f6325a22a9d2adeabf8a6ce91f25626e16242143c46bc5297366",
+      "environment": [
+        {
+          "name": "GSETTINGS_BACKEND",
+          "value": "memory"
+        },
+        {
+          "name": "GSETTINGS_SCHEMA_DIR",
+          "value": "/of-tools/schemas"
+        },
+        {
+          "name": "GIO_USE_VFS",
+          "value": "local"
+        }
+      ]
+    },
+    "HELD_OUT": {
+      "argv": [
+        "/of-tools/glib-oracle",
+        "held-out"
+      ],
+      "inputs": [],
+      "oracle": "exit-and-stdout",
+      "repetitions": 1,
+      "stdout_sha256": "f6a67d98822886c0fd4594c639452fbdb7005b67b064c133013380e62e775fff",
+      "environment": [
+        {
+          "name": "GSETTINGS_BACKEND",
+          "value": "memory"
+        },
+        {
+          "name": "GSETTINGS_SCHEMA_DIR",
+          "value": "/of-tools/schemas"
+        },
+        {
+          "name": "GIO_USE_VFS",
+          "value": "local"
+        }
+      ]
+    }
+  },
+  "collection": "qemu-user",
+  "policy": {
+    "exclude_and_record": true,
+    "non_inline_limit_percent": 2
+  },
+  "workload_setup": {
+    "inputs": [
+      {
+        "path": "workflow/v1/workloads/glib-oracle/org.tizen.orderfile.study.gschema.xml",
+        "sha256": "17bad067fe0b6e85ef4ec9921b37c16a4740ecdfbfe5273b60f6683d8e0bb0da"
+      },
+      {
+        "path": "workflow/v1/workloads/glib-oracle/workload.c",
+        "sha256": "5c8e6f2ded5fd42d695620baee3e8593609f1a883c270d88c1bd4edfc394e474"
+      }
+    ],
+    "commands": [
+      [
+        "/bin/sh",
+        "-ec",
+        "cc -O2 /of-source/workload.c -o glib-oracle $(pkg-config --cflags --libs gio-2.0 gobject-2.0 gmodule-2.0)"
+      ],
+      [
+        "/bin/sh",
+        "-ec",
+        "mkdir schemas && cp /of-source/*.xml schemas/ && glib-compile-schemas schemas"
+      ]
+    ],
+    "packages": []
+  }
+}

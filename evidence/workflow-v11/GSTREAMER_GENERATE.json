@@ -1,0 +1,99 @@
+{
+  "aggregate": {
+    "intersection": 105,
+    "jaccard": 1.0,
+    "union": 105
+  },
+  "by_dso": {
+    "libgstaudio-1.0.so.0": {
+      "intersection": 68,
+      "jaccard": 1.0,
+      "union": 68
+    },
+    "libgstaudioconvert.so": {
+      "intersection": 17,
+      "jaccard": 1.0,
+      "union": 17
+    },
+    "libgstaudiotestsrc.so": {
+      "intersection": 20,
+      "jaccard": 1.0,
+      "union": 20
+    },
+    "libgstreamer-1.0.so.0": {
+      "intersection": 0,
+      "jaccard": null,
+      "union": 0
+    }
+  },
+  "routes": {
+    "entry": {
+      "libgstaudio-1.0.so.0": {
+        "emitted": 68,
+        "excluded_by_category": {},
+        "excluded_percent": 0.0,
+        "observed_identities": 68,
+        "order_sha256": "02715c7ee07739b9ddb420a70c5145ea05b8421ada1155affeec0ea46ef57022",
+        "selection": "ORDERED"
+      },
+      "libgstaudioconvert.so": {
+        "emitted": 17,
+        "excluded_by_category": {},
+        "excluded_percent": 0.0,
+        "observed_identities": 17,
+        "order_sha256": "d296f9e592fac07671bdddd06b9bb2415dd097c66cfd9d72ea8255fdc64595ad",
+        "selection": "ORDERED"
+      },
+      "libgstaudiotestsrc.so": {
+        "emitted": 20,
+        "excluded_by_category": {},
+        "excluded_percent": 0.0,
+        "observed_identities": 20,
+        "order_sha256": "d0c8580ea47ac46e2edde23500f97887068afe9ae8350fefd96f7fa175b11239",
+        "selection": "ORDERED"
+      },
+      "libgstreamer-1.0.so.0": {
+        "emitted": 0,
+        "excluded_by_category": null,
+        "excluded_percent": null,
+        "observed_identities": null,
+        "reason": "Release ET_REL differs from captured closure",
+        "selection": "BASELINE"
+      }
+    },
+    "temporal": {
+      "libgstaudio-1.0.so.0": {
+        "emitted": 68,
+        "excluded_by_category": {},
+        "excluded_percent": 0.0,
+        "observed_identities": 68,
+        "order_sha256": "af05d85626ff8d3af0b83f85a0e90668f9d8f2a570bbfc37ae516facb0f9e7dc",
+        "selection": "ORDERED"
+      },
+      "libgstaudioconvert.so": {
+        "emitted": 17,
+        "excluded_by_category": {},
+        "excluded_percent": 0.0,
+        "observed_identities": 17,
+        "order_sha256": "d296f9e592fac07671bdddd06b9bb2415dd097c66cfd9d72ea8255fdc64595ad",
+        "selection": "ORDERED"
+      },
+      "libgstaudiotestsrc.so": {
+        "emitted": 20,
+        "excluded_by_category": {},
+        "excluded_percent": 0.0,
+        "observed_identities": 20,
+        "order_sha256": "d0c8580ea47ac46e2edde23500f97887068afe9ae8350fefd96f7fa175b11239",
+        "selection": "ORDERED"
+      },
+      "libgstreamer-1.0.so.0": {
+        "emitted": 0,
+        "excluded_by_category": null,
+        "excluded_percent": null,
+        "observed_identities": null,
+        "reason": "Release ET_REL differs from captured closure",
+        "selection": "BASELINE"
+      }
+    }
+  }
+}

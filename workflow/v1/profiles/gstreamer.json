@@ -1,0 +1,171 @@
+{
+  "schema": "common-orderfile-package-v1",
+  "package": "gstreamer",
+  "spec": "packaging/gstreamer.spec",
+  "architecture": "armv7l",
+  "build_system": "meson",
+  "targets": [
+    {
+      "soname": "libgstreamer-1.0.so.0",
+      "installed_variant": "product",
+      "install_path": "usr/lib/libgstreamer-1.0.so.0",
+      "variants": [
+        {
+          "name": "product",
+          "output": "*/build/subprojects/gstreamer/gst/libgstreamer-1.0.so.0.*"
+        }
+      ]
+    },
+    {
+      "soname": "libgstaudio-1.0.so.0",
+      "installed_variant": "product",
+      "install_path": "usr/lib/libgstaudio-1.0.so.0",
+      "variants": [
+        {
+          "name": "product",
+          "output": "*/build/subprojects/gst-plugins-base/gst-libs/gst/audio/libgstaudio-1.0.so.0.*"
+        }
+      ]
+    },
+    {
+      "soname": "libgstaudiotestsrc.so",
+      "installed_variant": "product",
+      "install_path": "usr/lib/gstreamer-1.0/libgstaudiotestsrc.so",
+      "variants": [
+        {
+          "name": "product",
+          "output": "*/build/subprojects/gst-plugins-base/gst/audiotestsrc/libgstaudiotestsrc.so"
+        }
+      ]
+    },
+    {
+      "soname": "libgstaudioconvert.so",
+      "installed_variant": "product",
+      "install_path": "usr/lib/gstreamer-1.0/libgstaudioconvert.so",
+      "variants": [
+        {
+          "name": "product",
+          "output": "*/build/subprojects/gst-plugins-base/gst/audioconvert/libgstaudioconvert.so"
+        }
+      ]
+    }
+  ],
+  "workloads": {
+    "TRAIN": {
+      "argv": [
+        "/usr/bin/gst-launch-1.0",
+        "-q",
+        "audiotestsrc",
+        "num-buffers=4",
+        "samplesperbuffer=64",
+        "wave=silence",
+        "!",
+        "audio/x-raw,format=S16LE,rate=8000,channels=1",
+        "!",
+        "audioconvert",
+        "!",
+        "tee",
+        "name=t",
+        "t.",
+        "!",
+        "queue",
+        "!",
+        "fakesink",
+        "sync=false",
+        "t.",
+        "!",
+        "queue",
+        "!",
+        "fdsink",
+        "fd=1"
+      ],
+      "inputs": [],
+      "oracle": "exit-and-stdout",
+      "repetitions": 1,
+      "stdout_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+      "environment": [
+        {
+          "name": "GST_REGISTRY_FORK",
+          "value": "no"
+        }
+      ]
+    },
+    "HELD_OUT": {
+      "argv": [
+        "/usr/bin/gst-launch-1.0",
+        "-q",
+        "filesrc",
+        "location={assets}/workflow/v1/workloads/gstreamer/held-out.s16le",
+        "!",
+        "rawaudioparse",
+        "num-channels=1",
+        "sample-rate=8000",
+        "pcm-format=s16le",
+        "!",
+        "audioconvert",
+        "!",
+        "tee",
+        "name=t",
+        "t.",
+        "!",
+        "queue",
+        "!",
+        "fakesink",
+        "sync=false",
+        "t.",
+        "!",
+        "queue",
+        "!",
+        "fdsink",
+        "fd=1"
+      ],
+      "inputs": [
+        {
+          "path": "workflow/v1/workloads/gstreamer/held-out.s16le",
+          "sha256": "ff43e93761bb3b0ede8fc719acda4cc19866b58bd26fedcf461f628f11b2e857"
+        }
+      ],
+      "oracle": "exit-and-stdout",
+      "repetitions": 1,
+      "stdout_sha256": "ff43e93761bb3b0ede8fc719acda4cc19866b58bd26fedcf461f628f11b2e857",
+      "environment": [
+        {
+          "name": "GST_REGISTRY_FORK",
+          "value": "no"
+        }
+      ]
+    }
+  },
+  "collection": "qemu-user",
+  "policy": {
+    "exclude_and_record": false,
+    "non_inline_limit_percent": 2
+  },
+  "source_rpm_sha256": "fe29431ab20a5643dbc5c0ce7cf427f92b7bd04f32ee5b792e15ae30e8118a19",
+  "source_members": [
+    {
+      "path": "packaging/0002-rtph265depay-Add-wait-for-keyframe-property.patch",
+      "sha256": "f5b45b7eef15c2184e1a993ee515c1a4e47f1f5a111ef78ac58b9dbffc08226e"
+    },
+    {
+      "path": "packaging/0003-rtph265depay-Add-request-keyframe-property.patch",
+      "sha256": "afdd979976e5e2598ad1f374d25f32d30abfac6660841623fb291f8ec1411e8a"
+    },
+    {
+      "path": "packaging/c1a9e25-to-cda54ff.diff.gz",
+      "sha256": "f885b161992129bc7bf930a766517529cc54cf7b7bedd29019bba40b12efec57"
+    },
+    {
+      "path": "packaging/gstreamer-1.24.11.tar.gz",
+      "sha256": "a7b9bf0904d3ae103291fc586679f55bd78dd96a1e871d8a58acfae7c71c7105"
+    },
+    {
+      "path": "packaging/gstreamer.manifest",
+      "sha256": "fb0fb6cb1bb1797b22de7824aacb4e577b0dfd7da460dfe4875d1bd61e3f688d"
+    },
+    {
+      "path": "packaging/gstreamer.spec",
+      "sha256": "d6aae50e9942b67454c87b0700d5d6b1296e5cf8c05e163030ff9403a19d2cf3"
+    }
+  ]
+}
